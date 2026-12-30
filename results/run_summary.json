@@ -1,0 +1,39 @@
+{
+  "elapsed_seconds": 135.9,
+  "binary_selected": {
+    "task": "binary",
+    "model": "hist_gradient_boosting",
+    "model_display": "Hist. gradient boosting",
+    "best_params": {
+      "clf__learning_rate": 0.1,
+      "clf__max_leaf_nodes": 31
+    },
+    "cv_f1_positive_mean": 0.9432039657511618,
+    "cv_f1_positive_std": 0.008750574153265326,
+    "n_train_groups": 400,
+    "n_test_groups": 100,
+    "n_train_segments": 9200,
+    "n_test_segments": 2300
+  },
+  "multiclass_selected": {
+    "task": "multiclass",
+    "model": "hist_gradient_boosting",
+    "model_display": "Hist. gradient boosting",
+    "best_params": {
+      "clf__learning_rate": 0.1,
+      "clf__max_leaf_nodes": 31
+    },
+    "cv_f1_macro_mean": 0.7494795351923511,
+    "cv_f1_macro_std": 0.016527114026206918,
+    "n_train_groups": 400,
+    "n_test_groups": 100,
+    "hyperparameter_note": "Hyperparameters were selected on the binary task and reused for the five-class extension; no separate five-class search was performed."
+  },
+  "n_features": 42,
+  "feature_groups": {
+    "time": 15,
+    "frequency": 16,
+    "wavelet": 11,
+    "combined": 42
+  }
+}

@@ -1,0 +1,2301 @@
+segment_id,recording_group,segment_index,label,label_name,seizure,prediction
+X15.V1.924,R924,X15,1,Seizure,1,1
+X16.V1.60,R60,X16,5,Eyes open,0,4
+X14.V1.56,R56,X14,5,Eyes open,0,4
+X19.V1.874,R874,X19,1,Seizure,1,1
+X9.V1.302,R302,X9,3,Healthy area,0,2
+X7.V1.541,R541,X7,4,Eyes closed,0,5
+X12.V1.733,R733,X12,2,Tumor region,0,2
+X11.V1.123,R123,X11,2,Tumor region,0,2
+X23.V1.281,R281,X23,4,Eyes closed,0,4
+X10.V1.913,R913,X10,3,Healthy area,0,3
+X20.V1.874,R874,X20,1,Seizure,1,1
+X13.V1.762,R762,X13,3,Healthy area,0,4
+X12.V1.951,R951,X12,4,Eyes closed,0,4
+X15.V1.281,R281,X15,4,Eyes closed,0,5
+X1.V1.104,R104,X1,1,Seizure,1,1
+X16.V1.515,R515,X16,2,Tumor region,0,2
+X23.V1.217,R217,X23,1,Seizure,1,1
+X3.V1.710,R710,X3,4,Eyes closed,0,5
+X6.V1.422,R422,X6,3,Healthy area,0,2
+X10.V1.44,R44,X10,5,Eyes open,0,5
+X22.V1.884,R884,X22,1,Seizure,1,1
+X17.V1.861,R861,X17,4,Eyes closed,0,4
+X15.V1.515,R515,X15,2,Tumor region,0,2
+X4.V1.515,R515,X4,2,Tumor region,0,3
+X10.V1.23,R23,X10,5,Eyes open,0,5
+X11.V1.383,R383,X11,2,Tumor region,0,2
+X4.V12,MISS_V12,X4,3,Healthy area,0,3
+X21.V1.60,R60,X21,5,Eyes open,0,5
+X18.V1.116,R116,X18,1,Seizure,1,1
+X5.V1.902,R902,X5,3,Healthy area,0,3
+X8.V1.483,R483,X8,2,Tumor region,0,3
+X16.V1.321,R321,X16,4,Eyes closed,0,4
+X1.V1.25,R25,X1,5,Eyes open,0,5
+X10.V1.834,R834,X10,1,Seizure,1,2
+X18.V1.415,R415,X18,2,Tumor region,0,2
+X3.V1.102,R102,X3,3,Healthy area,0,3
+X17.V1.541,R541,X17,4,Eyes closed,0,5
+X4.V1.50,R50,X4,5,Eyes open,0,5
+X8.V1.55,R55,X8,5,Eyes open,0,5
+X8.V1.252,R252,X8,3,Healthy area,0,3
+X9.V1.953,R953,X9,2,Tumor region,0,2
+X20.V1.58,R58,X20,5,Eyes open,0,4
+X14.V1.13,R13,X14,5,Eyes open,0,5
+X13.V1.23,R23,X13,5,Eyes open,0,5
+X16.V1.403,R403,X16,2,Tumor region,0,2
+X7.V1.151,R151,X7,4,Eyes closed,0,4
+X6.V1.2,R2,X6,5,Eyes open,0,5
+X18.V1.354,R354,X18,1,Seizure,1,1
+X6.V1.116,R116,X6,1,Seizure,1,1
+X16.V1.963,R963,X16,2,Tumor region,0,2
+X22.V1.511,R511,X22,4,Eyes closed,0,4
+X6.V1.393,R393,X6,2,Tumor region,0,2
+X13.V1.302,R302,X13,3,Healthy area,0,2
+X1.V1.541,R541,X1,4,Eyes closed,0,5
+X19.V1.483,R483,X19,2,Tumor region,0,2
+X9.V1.383,R383,X9,2,Tumor region,0,2
+X3.V1.372,R372,X3,3,Healthy area,0,3
+X12.V1.710,R710,X12,4,Eyes closed,0,5
+X12.V1.854,R854,X12,1,Seizure,1,1
+X10.V1.582,R582,X10,3,Healthy area,0,3
+X20.V1.424,R424,X20,1,Seizure,1,1
+X19.V1.421,R421,X19,4,Eyes closed,0,5
+X7.V1.7,R7,X7,5,Eyes open,0,5
+X12.V1.60,R60,X12,5,Eyes open,0,5
+X11.V1.13,R13,X11,5,Eyes open,0,3
+X9.V1.554,R554,X9,1,Seizure,1,1
+X4.V1.153,R153,X4,2,Tumor region,0,2
+X21.V1.917,R917,X21,1,Seizure,1,1
+X4.V1.762,R762,X4,3,Healthy area,0,3
+X8.V1.902,R902,X8,3,Healthy area,0,4
+X14.V1.60,R60,X14,5,Eyes open,0,5
+X12.V1.702,R702,X12,3,Healthy area,0,2
+X16.V1.902,R902,X16,3,Healthy area,0,4
+X15.V1.611,R611,X15,4,Eyes closed,0,4
+X23.V1.153,R153,X23,2,Tumor region,0,2
+X23.V1.541,R541,X23,4,Eyes closed,0,5
+X22.V1.482,R482,X22,3,Healthy area,0,3
+X2.V1.834,R834,X2,1,Seizure,1,2
+X4.V1.643,R643,X4,2,Tumor region,0,5
+X23.V12,MISS_V12,X23,3,Healthy area,0,3
+X21.V1.962,R962,X21,3,Healthy area,0,3
+X10.V1.973,R973,X10,2,Tumor region,0,2
+X16.V1.23,R23,X16,5,Eyes open,0,5
+X12.V1.143,R143,X12,2,Tumor region,0,3
+X4.V1.912,R912,X4,3,Healthy area,0,3
+X21.V1.50,R50,X21,5,Eyes open,0,5
+X9.V1.424,R424,X9,1,Seizure,1,4
+X20.V1.913,R913,X20,3,Healthy area,0,5
+X15.V1.511,R511,X15,4,Eyes closed,0,5
+X7.V1.217,R217,X7,1,Seizure,1,1
+X16.V1.712,R712,X16,3,Healthy area,0,3
+X1.V1.281,R281,X1,4,Eyes closed,0,5
+X13.V1.564,R564,X13,1,Seizure,1,1
+X17.V1.13,R13,X17,5,Eyes open,0,2
+X3.V1.483,R483,X3,2,Tumor region,0,5
+X6.V1.421,R421,X6,4,Eyes closed,0,4
+X12.V1.331,R331,X12,4,Eyes closed,0,4
+X17.V1.951,R951,X17,4,Eyes closed,0,4
+X1.V1.712,R712,X1,3,Healthy area,0,2
+X18.V1.634,R634,X18,1,Seizure,1,1
+X8.V1.631,R631,X8,4,Eyes closed,0,4
+X14.V1.383,R383,X14,2,Tumor region,0,2
+X12.V1.874,R874,X12,1,Seizure,1,1
+X13.V1.924,R924,X13,1,Seizure,1,1
+X9.V1.421,R421,X9,4,Eyes closed,0,5
+X11.V1.861,R861,X11,4,Eyes closed,0,4
+X20.V1.571,R571,X20,4,Eyes closed,0,4
+X13.V1.62,R62,X13,5,Eyes open,0,5
+X23.V1.62,R62,X23,5,Eyes open,0,5
+X21.V1.116,R116,X21,1,Seizure,1,1
+X3.V1.354,R354,X3,1,Seizure,1,1
+X11.V1.2,R2,X11,5,Eyes open,0,5
+X23.V1.35,R35,X23,5,Eyes open,0,5
+X2.V1.743,R743,X2,2,Tumor region,0,2
+X1.V1.562,R562,X1,3,Healthy area,0,3
+X13.V1.962,R962,X13,3,Healthy area,0,3
+X18.V1.271,R271,X18,4,Eyes closed,0,5
+X20.V1.834,R834,X20,1,Seizure,1,1
+X7.V12,MISS_V12,X7,3,Healthy area,0,2
+X2.V1.562,R562,X2,3,Healthy area,0,3
+X8.V1.281,R281,X8,4,Eyes closed,0,5
+X5.V1.102,R102,X5,3,Healthy area,0,3
+X18.V1.902,R902,X18,3,Healthy area,0,3
+X6.V1.815,R815,X6,2,Tumor region,0,2
+X13.V1.60,R60,X13,5,Eyes open,0,5
+X7.V1.924,R924,X7,1,Seizure,1,1
+X18.V1.217,R217,X18,1,Seizure,1,1
+X18.V1.771,R771,X18,4,Eyes closed,0,5
+X3.V1.743,R743,X3,2,Tumor region,0,2
+X23.V1.25,R25,X23,5,Eyes open,0,5
+X22.V1.912,R912,X22,3,Healthy area,0,3
+X2.V1.58,R58,X2,5,Eyes open,0,4
+X16.V1.734,R734,X16,1,Seizure,1,1
+X17.V1.762,R762,X17,3,Healthy area,0,3
+X14.V1.592,R592,X14,3,Healthy area,0,3
+X3.V1.252,R252,X3,3,Healthy area,0,3
+X4.V1.293,R293,X4,2,Tumor region,0,2
+X5.V1.281,R281,X5,4,Eyes closed,0,2
+X1.V1.22,R22,X1,5,Eyes open,0,5
+X19.V1.232,R232,X19,3,Healthy area,0,2
+X14.V1.86,R86,X14,5,Eyes open,0,5
+X9.V1.917,R917,X9,1,Seizure,1,1
+X2.V1.86,R86,X2,5,Eyes open,0,5
+X4.V1.143,R143,X4,2,Tumor region,0,2
+X7.V1.351,R351,X7,4,Eyes closed,0,4
+X18.V1.60,R60,X18,5,Eyes open,0,5
+X11.V1.951,R951,X11,4,Eyes closed,0,4
+X16.V1.713,R713,X16,3,Healthy area,0,2
+X11.V1.733,R733,X11,2,Tumor region,0,2
+X18.V1.884,R884,X18,1,Seizure,1,1
+X17.V1.333,R333,X17,2,Tumor region,0,3
+X4.V1.421,R421,X4,4,Eyes closed,0,5
+X1.V1.952,R952,X1,3,Healthy area,0,3
+X4.V1.712,R712,X4,3,Healthy area,0,3
+X3.V1.511,R511,X3,4,Eyes closed,0,5
+X13.V1.511,R511,X13,4,Eyes closed,0,5
+X11.V1.333,R333,X11,2,Tumor region,0,3
+X8.V1.733,R733,X8,2,Tumor region,0,3
+X8.V1.2,R2,X8,5,Eyes open,0,5
+X13.V1.25,R25,X13,5,Eyes open,0,5
+X11.V1.611,R611,X11,4,Eyes closed,0,4
+X18.V1.710,R710,X18,4,Eyes closed,0,4
+X21.V1.482,R482,X21,3,Healthy area,0,3
+X6.V1.281,R281,X6,4,Eyes closed,0,4
+X13.V1.50,R50,X13,5,Eyes open,0,5
+X3.V1.611,R611,X3,4,Eyes closed,0,4
+X17.V1.962,R962,X17,3,Healthy area,0,3
+X19.V1.22,R22,X19,5,Eyes open,0,5
+X23.V1.661,R661,X23,4,Eyes closed,0,4
+X6.V1.232,R232,X6,3,Healthy area,0,3
+X4.V1.902,R902,X4,3,Healthy area,0,4
+X22.V1.743,R743,X22,2,Tumor region,0,2
+X5.V12,MISS_V12,X5,3,Healthy area,0,2
+X1.V1.912,R912,X1,3,Healthy area,0,3
+X5.V1.403,R403,X5,2,Tumor region,0,3
+X19.V1.482,R482,X19,3,Healthy area,0,2
+X10.V1.35,R35,X10,5,Eyes open,0,5
+X20.V1.734,R734,X20,1,Seizure,1,1
+X20.V1.634,R634,X20,1,Seizure,1,1
+X18.V1.65,R65,X18,5,Eyes open,0,5
+X10.V1.372,R372,X10,3,Healthy area,0,3
+X11.V1.86,R86,X11,5,Eyes open,0,5
+X6.V1.592,R592,X6,3,Healthy area,0,2
+X8.V1.562,R562,X8,3,Healthy area,0,3
+X12.V1.884,R884,X12,1,Seizure,1,1
+X17.V1.415,R415,X17,2,Tumor region,0,2
+X19.V1.55,R55,X19,5,Eyes open,0,5
+X2.V1.284,R284,X2,1,Seizure,1,1
+X4.V1.713,R713,X4,3,Healthy area,0,3
+X18.V1.734,R734,X18,1,Seizure,1,1
+X21.V1.151,R151,X21,4,Eyes closed,0,4
+X22.V1.515,R515,X22,2,Tumor region,0,2
+X6.V1.582,R582,X6,3,Healthy area,0,3
+X23.V1.60,R60,X23,5,Eyes open,0,5
+X23.V1.44,R44,X23,5,Eyes open,0,4
+X10.V1.511,R511,X10,4,Eyes closed,0,4
+X21.V1.44,R44,X21,5,Eyes open,0,5
+X6.V1.12,R12,X6,5,Eyes open,0,5
+X21.V1.541,R541,X21,4,Eyes closed,0,5
+X16.V1.482,R482,X16,3,Healthy area,0,3
+X3.V1.153,R153,X3,2,Tumor region,0,3
+X17.V1.834,R834,X17,1,Seizure,1,2
+X5.V1.482,R482,X5,3,Healthy area,0,3
+X16.V1.917,R917,X16,1,Seizure,1,1
+X17.V1.643,R643,X17,2,Tumor region,0,4
+X23.V1.91,R91,X23,5,Eyes open,0,5
+X17.V12,MISS_V12,X17,3,Healthy area,0,3
+X12.V1.372,R372,X12,3,Healthy area,0,3
+X21.V1.511,R511,X21,4,Eyes closed,0,5
+X5.V1.734,R734,X5,1,Seizure,1,4
+X8.V1.564,R564,X8,1,Seizure,1,1
+X12.V1.592,R592,X12,3,Healthy area,0,3
+X12.V1.281,R281,X12,4,Eyes closed,0,4
+X6.V1.511,R511,X6,4,Eyes closed,0,4
+X14.V1.854,R854,X14,1,Seizure,1,1
+X7.V1.281,R281,X7,4,Eyes closed,0,5
+X20.V1.912,R912,X20,3,Healthy area,0,3
+X6.V1.661,R661,X6,4,Eyes closed,0,1
+X17.V1.56,R56,X17,5,Eyes open,0,5
+X16.V1.953,R953,X16,2,Tumor region,0,2
+X20.V1.35,R35,X20,5,Eyes open,0,5
+X14.V1.834,R834,X14,1,Seizure,1,2
+X14.V1.861,R861,X14,4,Eyes closed,0,4
+X17.V1.23,R23,X17,5,Eyes open,0,5
+X20.V1.963,R963,X20,2,Tumor region,0,2
+X17.V1.924,R924,X17,1,Seizure,1,1
+X10.V1.483,R483,X10,2,Tumor region,0,2
+X15.V1.913,R913,X15,3,Healthy area,0,3
+X10.V1.55,R55,X10,5,Eyes open,0,5
+X21.V1.284,R284,X21,1,Seizure,1,1
+X23.V1.815,R815,X23,2,Tumor region,0,3
+X11.V1.252,R252,X11,3,Healthy area,0,3
+X8.V1.874,R874,X8,1,Seizure,1,1
+X7.V1.562,R562,X7,3,Healthy area,0,3
+X21.V1.321,R321,X21,4,Eyes closed,0,5
+X3.V1.304,R304,X3,1,Seizure,1,1
+X3.V1.712,R712,X3,3,Healthy area,0,2
+X11.V1.193,R193,X11,2,Tumor region,0,2
+X7.V1.60,R60,X7,5,Eyes open,0,4
+X18.V1.104,R104,X18,1,Seizure,1,1
+X7.V1.321,R321,X7,4,Eyes closed,0,5
+X13.V1.912,R912,X13,3,Healthy area,0,3
+X11.V1.7,R7,X11,5,Eyes open,0,5
+X3.V1.116,R116,X3,1,Seizure,1,1
+X16.V1.232,R232,X16,3,Healthy area,0,3
+X20.V1.631,R631,X20,4,Eyes closed,0,4
+X22.V1.251,R251,X22,4,Eyes closed,0,4
+X4.V1.372,R372,X4,3,Healthy area,0,3
+X21.V1.953,R953,X21,2,Tumor region,0,2
+X14.V1.743,R743,X14,2,Tumor region,0,2
+X3.V1.453,R453,X3,2,Tumor region,0,4
+X23.V1.271,R271,X23,4,Eyes closed,0,4
+X10.V1.713,R713,X10,3,Healthy area,0,2
+X7.V1.44,R44,X7,5,Eyes open,0,5
+X10.V1.482,R482,X10,3,Healthy area,0,2
+X19.V1.56,R56,X19,5,Eyes open,0,5
+X18.V1.252,R252,X18,3,Healthy area,0,3
+X19.V1.917,R917,X19,1,Seizure,1,1
+X13.V1.743,R743,X13,2,Tumor region,0,3
+X16.V1.634,R634,X16,1,Seizure,1,1
+X21.V1.415,R415,X21,2,Tumor region,0,2
+X2.V1.321,R321,X2,4,Eyes closed,0,4
+X17.V1.483,R483,X17,2,Tumor region,0,2
+X22.V1.854,R854,X22,1,Seizure,1,1
+X15.V1.710,R710,X15,4,Eyes closed,0,5
+X14.V1.143,R143,X14,2,Tumor region,0,3
+X16.V1.331,R331,X16,4,Eyes closed,0,4
+X17.V1.422,R422,X17,3,Healthy area,0,3
+X9.V1.35,R35,X9,5,Eyes open,0,4
+X18.V1.762,R762,X18,3,Healthy area,0,3
+X13.V1.251,R251,X13,4,Eyes closed,0,4
+X6.V1.764,R764,X6,1,Seizure,1,1
+X11.V12,MISS_V12,X11,3,Healthy area,0,3
+X22.V1.564,R564,X22,1,Seizure,1,1
+X15.V1.123,R123,X15,2,Tumor region,0,3
+X10.V1.143,R143,X10,2,Tumor region,0,2
+X3.V1.424,R424,X3,1,Seizure,1,1
+X15.V1.104,R104,X15,1,Seizure,1,1
+X14.V1.912,R912,X14,3,Healthy area,0,2
+X7.V1.372,R372,X7,3,Healthy area,0,3
+X22.V1.116,R116,X22,1,Seizure,1,1
+X3.V1.217,R217,X3,1,Seizure,1,1
+X13.V1.232,R232,X13,3,Healthy area,0,2
+X19.V1.304,R304,X19,1,Seizure,1,1
+X4.V1.60,R60,X4,5,Eyes open,0,4
+X17.V1.511,R511,X17,4,Eyes closed,0,4
+X16.V1.421,R421,X16,4,Eyes closed,0,5
+X4.V1.834,R834,X4,1,Seizure,1,1
+X20.V1.143,R143,X20,2,Tumor region,0,2
+X14.V1.631,R631,X14,4,Eyes closed,0,4
+X11.V1.281,R281,X11,4,Eyes closed,0,4
+X23.V1.582,R582,X23,3,Healthy area,0,3
+X2.V1.564,R564,X2,1,Seizure,1,1
+X5.V1.304,R304,X5,1,Seizure,1,1
+X10.V1.424,R424,X10,1,Seizure,1,1
+X22.V1.712,R712,X22,3,Healthy area,0,3
+X6.V1.151,R151,X6,4,Eyes closed,0,4
+X19.V1.422,R422,X19,3,Healthy area,0,2
+X3.V1.13,R13,X3,5,Eyes open,0,5
+X14.V1.661,R661,X14,4,Eyes closed,0,4
+X20.V1.962,R962,X20,3,Healthy area,0,3
+X13.V1.111,R111,X13,4,Eyes closed,0,5
+X12.V1.12,R12,X12,5,Eyes open,0,5
+X12.V1.962,R962,X12,3,Healthy area,0,3
+X2.V1.217,R217,X2,1,Seizure,1,1
+X1.V1.571,R571,X1,4,Eyes closed,0,4
+X12.V1.62,R62,X12,5,Eyes open,0,5
+X10.V1.963,R963,X10,2,Tumor region,0,2
+X20.V1.60,R60,X20,5,Eyes open,0,5
+X17.V1.424,R424,X17,1,Seizure,1,1
+X22.V1.764,R764,X22,1,Seizure,1,1
+X16.V1.643,R643,X16,2,Tumor region,0,3
+X11.V1.251,R251,X11,4,Eyes closed,0,4
+X20.V1.973,R973,X20,2,Tumor region,0,2
+X18.V1.393,R393,X18,2,Tumor region,0,3
+X1.V1.854,R854,X1,1,Seizure,1,1
+X16.V1.541,R541,X16,4,Eyes closed,0,5
+X3.V1.62,R62,X3,5,Eyes open,0,5
+X14.V1.482,R482,X14,3,Healthy area,0,2
+X8.V1.15,R15,X8,5,Eyes open,0,5
+X7.V1.861,R861,X7,4,Eyes closed,0,4
+X6.V1.13,R13,X6,5,Eyes open,0,5
+X19.V1.104,R104,X19,1,Seizure,1,1
+X7.V1.302,R302,X7,3,Healthy area,0,3
+X23.V1.86,R86,X23,5,Eyes open,0,5
+X20.V1.25,R25,X20,5,Eyes open,0,4
+X13.V1.910,R910,X13,4,Eyes closed,0,4
+X1.V1.393,R393,X1,2,Tumor region,0,2
+X15.V1.631,R631,X15,4,Eyes closed,0,4
+X20.V1.917,R917,X20,1,Seizure,1,1
+X12.V1.13,R13,X12,5,Eyes open,0,2
+X10.V1.102,R102,X10,3,Healthy area,0,3
+X3.V1.86,R86,X3,5,Eyes open,0,5
+X21.V1.571,R571,X21,4,Eyes closed,0,4
+X21.V1.86,R86,X21,5,Eyes open,0,5
+X7.V1.815,R815,X7,2,Tumor region,0,3
+X17.V1.913,R913,X17,3,Healthy area,0,3
+X13.V1.582,R582,X13,3,Healthy area,0,3
+X21.V1.515,R515,X21,2,Tumor region,0,3
+X11.V1.564,R564,X11,1,Seizure,1,1
+X13.V12,MISS_V12,X13,3,Healthy area,0,3
+X23.V1.251,R251,X23,4,Eyes closed,0,4
+X6.V1.60,R60,X6,5,Eyes open,0,5
+X21.V1.643,R643,X21,2,Tumor region,0,5
+X13.V1.771,R771,X13,4,Eyes closed,0,4
+X14.V1.193,R193,X14,2,Tumor region,0,3
+X8.V1.771,R771,X8,4,Eyes closed,0,5
+X3.V1.56,R56,X3,5,Eyes open,0,5
+X1.V1.304,R304,X1,1,Seizure,1,1
+X11.V1.12,R12,X11,5,Eyes open,0,3
+X18.V1.304,R304,X18,1,Seizure,1,1
+X14.V1.733,R733,X14,2,Tumor region,0,2
+X23.V1.65,R65,X23,5,Eyes open,0,5
+X5.V1.372,R372,X5,3,Healthy area,0,3
+X20.V1.743,R743,X20,2,Tumor region,0,3
+X3.V1.913,R913,X3,3,Healthy area,0,3
+X18.V1.13,R13,X18,5,Eyes open,0,5
+X2.V1.331,R331,X2,4,Eyes closed,0,4
+X18.V1.35,R35,X18,5,Eyes open,0,5
+X4.V1.631,R631,X4,4,Eyes closed,0,4
+X15.V1.35,R35,X15,5,Eyes open,0,4
+X18.V1.743,R743,X18,2,Tumor region,0,2
+X1.V1.453,R453,X1,2,Tumor region,0,3
+X3.V1.193,R193,X3,2,Tumor region,0,3
+X10.V1.762,R762,X10,3,Healthy area,0,3
+X18.V1.151,R151,X18,4,Eyes closed,0,4
+X17.V1.453,R453,X17,2,Tumor region,0,5
+X5.V1.562,R562,X5,3,Healthy area,0,3
+X4.V1.383,R383,X4,2,Tumor region,0,3
+X16.V1.7,R7,X16,5,Eyes open,0,5
+X21.V1.331,R331,X21,4,Eyes closed,0,4
+X10.V1.592,R592,X10,3,Healthy area,0,3
+X10.V1.631,R631,X10,4,Eyes closed,0,4
+X2.V1.50,R50,X2,5,Eyes open,0,5
+X2.V1.116,R116,X2,1,Seizure,1,1
+X20.V1.55,R55,X20,5,Eyes open,0,4
+X2.V1.44,R44,X2,5,Eyes open,0,5
+X14.V1.271,R271,X14,4,Eyes closed,0,4
+X6.V1.7,R7,X6,5,Eyes open,0,5
+X9.V1.293,R293,X9,2,Tumor region,0,2
+X17.V1.193,R193,X17,2,Tumor region,0,2
+X15.V1.7,R7,X15,5,Eyes open,0,5
+X13.V1.973,R973,X13,2,Tumor region,0,2
+X10.V1.634,R634,X10,1,Seizure,1,1
+X19.V1.2,R2,X19,5,Eyes open,0,4
+X12.V1.333,R333,X12,2,Tumor region,0,2
+X18.V1.62,R62,X18,5,Eyes open,0,2
+X12.V1.483,R483,X12,2,Tumor region,0,3
+X11.V1.815,R815,X11,2,Tumor region,0,2
+X13.V1.917,R917,X13,1,Seizure,1,1
+X19.V1.710,R710,X19,4,Eyes closed,0,4
+X8.V1.854,R854,X8,1,Seizure,1,1
+X12.V12,MISS_V12,X12,3,Healthy area,0,3
+X11.V1.661,R661,X11,4,Eyes closed,0,4
+X14.V1.91,R91,X14,5,Eyes open,0,5
+X13.V1.952,R952,X13,3,Healthy area,0,3
+X8.V1.383,R383,X8,2,Tumor region,0,2
+X17.V1.153,R153,X17,2,Tumor region,0,5
+X18.V1.951,R951,X18,4,Eyes closed,0,4
+X1.V1.702,R702,X1,3,Healthy area,0,3
+X18.V1.102,R102,X18,3,Healthy area,0,3
+X21.V1.661,R661,X21,4,Eyes closed,0,4
+X9.V1.712,R712,X9,3,Healthy area,0,2
+X7.V1.515,R515,X7,2,Tumor region,0,2
+X12.V1.664,R664,X12,1,Seizure,1,1
+X8.V1.58,R58,X8,5,Eyes open,0,4
+X8.V1.421,R421,X8,4,Eyes closed,0,4
+X9.V1.123,R123,X9,2,Tumor region,0,3
+X19.V1.91,R91,X19,5,Eyes open,0,5
+X21.V1.13,R13,X21,5,Eyes open,0,5
+X23.V1.554,R554,X23,1,Seizure,1,1
+X3.V1.764,R764,X3,1,Seizure,1,1
+X23.V1.372,R372,X23,3,Healthy area,0,5
+X21.V1.354,R354,X21,1,Seizure,1,1
+X3.V1.151,R151,X3,4,Eyes closed,0,4
+X10.V1.281,R281,X10,4,Eyes closed,0,4
+X8.V1.393,R393,X8,2,Tumor region,0,2
+X18.V1.562,R562,X18,3,Healthy area,0,3
+X17.V1.393,R393,X17,2,Tumor region,0,2
+X15.V1.116,R116,X15,1,Seizure,1,1
+X12.V1.393,R393,X12,2,Tumor region,0,3
+X18.V1.952,R952,X18,3,Healthy area,0,5
+X15.V1.111,R111,X15,4,Eyes closed,0,4
+X16.V1.91,R91,X16,5,Eyes open,0,5
+X21.V1.111,R111,X21,4,Eyes closed,0,4
+X16.V1.884,R884,X16,1,Seizure,1,1
+X1.V1.293,R293,X1,2,Tumor region,0,2
+X21.V1.22,R22,X21,5,Eyes open,0,3
+X16.V1.562,R562,X16,3,Healthy area,0,3
+X22.V1.611,R611,X22,4,Eyes closed,0,4
+X13.V1.123,R123,X13,2,Tumor region,0,3
+X23.V1.874,R874,X23,1,Seizure,1,1
+X9.V1.13,R13,X9,5,Eyes open,0,2
+X17.V1.271,R271,X17,4,Eyes closed,0,2
+X18.V1.293,R293,X18,2,Tumor region,0,2
+X5.V1.302,R302,X5,3,Healthy area,0,2
+X5.V1.104,R104,X5,1,Seizure,1,1
+X12.V1.116,R116,X12,1,Seizure,1,1
+X22.V1.554,R554,X22,1,Seizure,1,2
+X9.V1.102,R102,X9,3,Healthy area,0,3
+X4.V1.56,R56,X4,5,Eyes open,0,2
+X5.V1.44,R44,X5,5,Eyes open,0,5
+X8.V1.541,R541,X8,4,Eyes closed,0,4
+X1.V1.351,R351,X1,4,Eyes closed,0,5
+X22.V1.143,R143,X22,2,Tumor region,0,3
+X9.V1.7,R7,X9,5,Eyes open,0,5
+X8.V1.592,R592,X8,3,Healthy area,0,3
+X3.V1.293,R293,X3,2,Tumor region,0,3
+X15.V1.963,R963,X15,2,Tumor region,0,3
+X11.V1.151,R151,X11,4,Eyes closed,0,4
+X9.V1.321,R321,X9,4,Eyes closed,0,4
+X1.V1.217,R217,X1,1,Seizure,1,1
+X20.V1.93,R93,X20,5,Eyes open,0,5
+X16.V1.104,R104,X16,1,Seizure,1,1
+X6.V1.571,R571,X6,4,Eyes closed,0,4
+X6.V1.541,R541,X6,4,Eyes closed,0,5
+X2.V1.733,R733,X2,2,Tumor region,0,2
+X8.V1.884,R884,X8,1,Seizure,1,1
+X12.V1.924,R924,X12,1,Seizure,1,1
+X2.V1.910,R910,X2,4,Eyes closed,0,4
+X15.V1.764,R764,X15,1,Seizure,1,1
+X15.V1.861,R861,X15,4,Eyes closed,0,4
+X8.V1.611,R611,X8,4,Eyes closed,0,4
+X16.V12,MISS_V12,X16,3,Healthy area,0,2
+X17.V1.60,R60,X17,5,Eyes open,0,5
+X7.V1.643,R643,X7,2,Tumor region,0,5
+X17.V1.104,R104,X17,1,Seizure,1,1
+X9.V1.111,R111,X9,4,Eyes closed,0,5
+X6.V1.712,R712,X6,3,Healthy area,0,3
+X7.V1.143,R143,X7,2,Tumor region,0,2
+X8.V1.274,R274,X8,1,Seizure,1,1
+X22.V1.902,R902,X22,3,Healthy area,0,3
+X23.V1.284,R284,X23,1,Seizure,1,1
+X2.V1.383,R383,X2,2,Tumor region,0,3
+X20.V1.422,R422,X20,3,Healthy area,0,2
+X14.V1.252,R252,X14,3,Healthy area,0,2
+X8.V1.973,R973,X8,2,Tumor region,0,2
+X19.V1.383,R383,X19,2,Tumor region,0,3
+X18.V1.582,R582,X18,3,Healthy area,0,3
+X6.V1.321,R321,X6,4,Eyes closed,0,4
+X11.V1.25,R25,X11,5,Eyes open,0,5
+X10.V1.111,R111,X10,4,Eyes closed,0,4
+X17.V1.910,R910,X17,4,Eyes closed,0,4
+X17.V1.58,R58,X17,5,Eyes open,0,2
+X16.V1.284,R284,X16,1,Seizure,1,1
+X4.V1.393,R393,X4,2,Tumor region,0,3
+X21.V1.910,R910,X21,4,Eyes closed,0,4
+X23.V1.453,R453,X23,2,Tumor region,0,5
+X8.V1.351,R351,X8,4,Eyes closed,0,4
+X21.V1.424,R424,X21,1,Seizure,1,4
+X12.V1.91,R91,X12,5,Eyes open,0,5
+X5.V1.743,R743,X5,2,Tumor region,0,2
+X19.V1.951,R951,X19,4,Eyes closed,0,4
+X19.V1.93,R93,X19,5,Eyes open,0,4
+X13.V1.713,R713,X13,3,Healthy area,0,3
+X23.V1.511,R511,X23,4,Eyes closed,0,5
+X20.V1.321,R321,X20,4,Eyes closed,0,4
+X1.V1.743,R743,X1,2,Tumor region,0,2
+X14.V1.55,R55,X14,5,Eyes open,0,5
+X7.V1.393,R393,X7,2,Tumor region,0,3
+X4.V1.15,R15,X4,5,Eyes open,0,3
+X3.V1.963,R963,X3,2,Tumor region,0,2
+X10.V1.7,R7,X10,5,Eyes open,0,5
+X5.V1.854,R854,X5,1,Seizure,1,1
+X20.V1.91,R91,X20,5,Eyes open,0,5
+X23.V1.12,R12,X23,5,Eyes open,0,2
+X23.V1.13,R13,X23,5,Eyes open,0,3
+X13.V1.611,R611,X13,4,Eyes closed,0,4
+X12.V1.65,R65,X12,5,Eyes open,0,5
+X12.V1.913,R913,X12,3,Healthy area,0,3
+X5.V1.483,R483,X5,2,Tumor region,0,3
+X10.V1.952,R952,X10,3,Healthy area,0,3
+X17.V1.102,R102,X17,3,Healthy area,0,2
+X20.V1.884,R884,X20,1,Seizure,1,1
+X13.V1.331,R331,X13,4,Eyes closed,0,5
+X18.V1.111,R111,X18,4,Eyes closed,0,5
+X20.V1.15,R15,X20,5,Eyes open,0,5
+X22.V1.22,R22,X22,5,Eyes open,0,5
+X9.V12,MISS_V12,X9,3,Healthy area,0,2
+X5.V1.861,R861,X5,4,Eyes closed,0,4
+X2.V1.143,R143,X2,2,Tumor region,0,2
+X7.V1.25,R25,X7,5,Eyes open,0,5
+X11.V1.702,R702,X11,3,Healthy area,0,3
+X5.V1.13,R13,X5,5,Eyes open,0,5
+X4.V1.562,R562,X4,3,Healthy area,0,2
+X23.V1.421,R421,X23,4,Eyes closed,0,5
+X10.V1.271,R271,X10,4,Eyes closed,0,4
+X6.V1.664,R664,X6,1,Seizure,1,1
+X21.V1.15,R15,X21,5,Eyes open,0,5
+X1.V1.321,R321,X1,4,Eyes closed,0,4
+X9.V1.274,R274,X9,1,Seizure,1,1
+X15.V1.973,R973,X15,2,Tumor region,0,2
+X16.V1.924,R924,X16,1,Seizure,1,1
+X17.V1.304,R304,X17,1,Seizure,1,1
+X8.V1.60,R60,X8,5,Eyes open,0,5
+X17.V1.12,R12,X17,5,Eyes open,0,3
+X6.V1.953,R953,X6,2,Tumor region,0,4
+X3.V1.351,R351,X3,4,Eyes closed,0,5
+X22.V1.274,R274,X22,1,Seizure,1,1
+X11.V1.217,R217,X11,1,Seizure,1,1
+X16.V1.25,R25,X16,5,Eyes open,0,5
+X19.V1.924,R924,X19,1,Seizure,1,1
+X7.V1.193,R193,X7,2,Tumor region,0,3
+X16.V1.511,R511,X16,4,Eyes closed,0,4
+X15.V1.854,R854,X15,1,Seizure,1,1
+X17.V1.251,R251,X17,4,Eyes closed,0,4
+X2.V1.917,R917,X2,1,Seizure,1,1
+X20.V1.661,R661,X20,4,Eyes closed,0,4
+X9.V1.86,R86,X9,5,Eyes open,0,5
+X21.V12,MISS_V12,X21,3,Healthy area,0,3
+X10.V1.710,R710,X10,4,Eyes closed,0,5
+X15.V1.65,R65,X15,5,Eyes open,0,5
+X22.V1.582,R582,X22,3,Healthy area,0,3
+X10.V1.50,R50,X10,5,Eyes open,0,5
+X19.V1.733,R733,X19,2,Tumor region,0,2
+X3.V1.55,R55,X3,5,Eyes open,0,5
+X12.V1.7,R7,X12,5,Eyes open,0,5
+X4.V1.854,R854,X4,1,Seizure,1,1
+X15.V1.55,R55,X15,5,Eyes open,0,2
+X15.V1.151,R151,X15,4,Eyes closed,0,4
+X4.V1.252,R252,X4,3,Healthy area,0,3
+X18.V1.912,R912,X18,3,Healthy area,0,3
+X4.V1.23,R23,X4,5,Eyes open,0,5
+X13.V1.634,R634,X13,1,Seizure,1,1
+X23.V1.143,R143,X23,2,Tumor region,0,2
+X9.V1.58,R58,X9,5,Eyes open,0,4
+X21.V1.58,R58,X21,5,Eyes open,0,5
+X15.V1.232,R232,X15,3,Healthy area,0,5
+X3.V1.861,R861,X3,4,Eyes closed,0,4
+X7.V1.13,R13,X7,5,Eyes open,0,5
+X16.V1.913,R913,X16,3,Healthy area,0,3
+X12.V1.631,R631,X12,4,Eyes closed,0,4
+X11.V1.771,R771,X11,4,Eyes closed,0,4
+X9.V1.884,R884,X9,1,Seizure,1,1
+X19.V1.393,R393,X19,2,Tumor region,0,3
+X14.V1.7,R7,X14,5,Eyes open,0,5
+X16.V1.952,R952,X16,3,Healthy area,0,3
+X23.V1.884,R884,X23,1,Seizure,1,1
+X15.V12,MISS_V12,X15,3,Healthy area,0,3
+X12.V1.861,R861,X12,4,Eyes closed,0,4
+X3.V1.815,R815,X3,2,Tumor region,0,3
+X23.V1.962,R962,X23,3,Healthy area,0,3
+X13.V1.271,R271,X13,4,Eyes closed,0,2
+X1.V1.815,R815,X1,2,Tumor region,0,3
+X23.V1.22,R22,X23,5,Eyes open,0,5
+X21.V1.351,R351,X21,4,Eyes closed,0,4
+X3.V1.664,R664,X3,1,Seizure,1,1
+X19.V1.23,R23,X19,5,Eyes open,0,5
+X1.V1.415,R415,X1,2,Tumor region,0,2
+X13.V1.403,R403,X13,2,Tumor region,0,2
+X18.V1.351,R351,X18,4,Eyes closed,0,5
+X22.V1.541,R541,X22,4,Eyes closed,0,5
+X1.V1.333,R333,X1,2,Tumor region,0,3
+X9.V1.743,R743,X9,2,Tumor region,0,3
+X20.V1.116,R116,X20,1,Seizure,1,1
+X7.V1.304,R304,X7,1,Seizure,1,1
+X21.V1.815,R815,X21,2,Tumor region,0,2
+X8.V1.661,R661,X8,4,Eyes closed,0,4
+X19.V1.764,R764,X19,1,Seizure,1,1
+X23.V1.913,R913,X23,3,Healthy area,0,5
+X13.V1.913,R913,X13,3,Healthy area,0,3
+X14.V1.515,R515,X14,2,Tumor region,0,2
+X2.V1.302,R302,X2,3,Healthy area,0,2
+X22.V1.56,R56,X22,5,Eyes open,0,5
+X7.V1.116,R116,X7,1,Seizure,1,1
+X5.V1.661,R661,X5,4,Eyes closed,0,4
+X22.V1.953,R953,X22,2,Tumor region,0,5
+X9.V1.151,R151,X9,4,Eyes closed,0,4
+X14.V1.953,R953,X14,2,Tumor region,0,4
+X16.V1.571,R571,X16,4,Eyes closed,0,4
+X13.V1.153,R153,X13,2,Tumor region,0,2
+X6.V1.702,R702,X6,3,Healthy area,0,2
+X14.V1.93,R93,X14,5,Eyes open,0,2
+X7.V1.104,R104,X7,1,Seizure,1,1
+X2.V1.712,R712,X2,3,Healthy area,0,3
+X17.V1.354,R354,X17,1,Seizure,1,1
+X21.V1.65,R65,X21,5,Eyes open,0,5
+X16.V1.422,R422,X16,3,Healthy area,0,3
+X12.V1.554,R554,X12,1,Seizure,1,1
+X9.V1.861,R861,X9,4,Eyes closed,0,4
+X3.V1.7,R7,X3,5,Eyes open,0,5
+X14.V1.111,R111,X14,4,Eyes closed,0,5
+X17.V1.403,R403,X17,2,Tumor region,0,2
+X18.V1.453,R453,X18,2,Tumor region,0,3
+X7.V1.93,R93,X7,5,Eyes open,0,5
+X4.V1.251,R251,X4,4,Eyes closed,0,4
+X4.V1.917,R917,X4,1,Seizure,1,1
+X12.V1.383,R383,X12,2,Tumor region,0,2
+X15.V1.421,R421,X15,4,Eyes closed,0,4
+X22.V1.293,R293,X22,2,Tumor region,0,2
+X5.V1.771,R771,X5,4,Eyes closed,0,4
+X10.V1.422,R422,X10,3,Healthy area,0,3
+X11.V1.743,R743,X11,2,Tumor region,0,2
+X13.V1.854,R854,X13,1,Seizure,1,1
+X11.V1.284,R284,X11,1,Seizure,1,1
+X13.V1.764,R764,X13,1,Seizure,1,1
+X15.V1.562,R562,X15,3,Healthy area,0,3
+X13.V1.7,R7,X13,5,Eyes open,0,5
+X9.V1.962,R962,X9,3,Healthy area,0,3
+X20.V1.383,R383,X20,2,Tumor region,0,3
+X1.V1.302,R302,X1,3,Healthy area,0,3
+X11.V1.912,R912,X11,3,Healthy area,0,3
+X22.V1.815,R815,X22,2,Tumor region,0,2
+X15.V1.351,R351,X15,4,Eyes closed,0,4
+X2.V1.25,R25,X2,5,Eyes open,0,5
+X5.V1.111,R111,X5,4,Eyes closed,0,4
+X23.V1.104,R104,X23,1,Seizure,1,1
+X22.V12,MISS_V12,X22,3,Healthy area,0,3
+X6.V1.293,R293,X6,2,Tumor region,0,2
+X4.V1.424,R424,X4,1,Seizure,1,1
+X12.V1.44,R44,X12,5,Eyes open,0,5
+X21.V1.951,R951,X21,4,Eyes closed,0,4
+X1.V1.592,R592,X1,3,Healthy area,0,2
+X2.V1.611,R611,X2,4,Eyes closed,0,4
+X8.V1.331,R331,X8,4,Eyes closed,0,4
+X11.V1.482,R482,X11,3,Healthy area,0,3
+X9.V1.55,R55,X9,5,Eyes open,0,5
+X15.V1.453,R453,X15,2,Tumor region,0,4
+X6.V1.762,R762,X6,3,Healthy area,0,2
+X7.V1.664,R664,X7,1,Seizure,1,1
+X22.V1.733,R733,X22,2,Tumor region,0,2
+X1.V1.56,R56,X1,5,Eyes open,0,5
+X21.V1.232,R232,X21,3,Healthy area,0,3
+X23.V1.482,R482,X23,3,Healthy area,0,3
+X8.V1.951,R951,X8,4,Eyes closed,0,5
+X19.V1.111,R111,X19,4,Eyes closed,0,5
+X20.V1.111,R111,X20,4,Eyes closed,0,4
+X17.V1.15,R15,X17,5,Eyes open,0,5
+X4.V1.13,R13,X4,5,Eyes open,0,5
+X15.V1.44,R44,X15,5,Eyes open,0,5
+X9.V1.331,R331,X9,4,Eyes closed,0,4
+X8.V1.453,R453,X8,2,Tumor region,0,2
+X2.V1.453,R453,X2,2,Tumor region,0,3
+X8.V1.93,R93,X8,5,Eyes open,0,3
+X21.V1.713,R713,X21,3,Healthy area,0,2
+X9.V1.44,R44,X9,5,Eyes open,0,5
+X13.V1.421,R421,X13,4,Eyes closed,0,5
+X12.V1.104,R104,X12,1,Seizure,1,1
+X16.V1.743,R743,X16,2,Tumor region,0,2
+X13.V1.217,R217,X13,1,Seizure,1,1
+X5.V1.571,R571,X5,4,Eyes closed,0,4
+X19.V1.734,R734,X19,1,Seizure,1,1
+X8.V1.13,R13,X8,5,Eyes open,0,5
+X12.V1.321,R321,X12,4,Eyes closed,0,5
+X2.V1.111,R111,X2,4,Eyes closed,0,5
+X16.V1.592,R592,X16,3,Healthy area,0,3
+X20.V1.815,R815,X20,2,Tumor region,0,2
+X3.V1.910,R910,X3,4,Eyes closed,0,4
+X6.V1.453,R453,X6,2,Tumor region,0,2
+X14.V1.611,R611,X14,4,Eyes closed,0,4
+X6.V1.917,R917,X6,1,Seizure,1,1
+X23.V1.7,R7,X23,5,Eyes open,0,5
+X9.V1.65,R65,X9,5,Eyes open,0,5
+X6.V1.284,R284,X6,1,Seizure,1,1
+X7.V1.354,R354,X7,1,Seizure,1,1
+X11.V1.393,R393,X11,2,Tumor region,0,3
+X10.V1.541,R541,X10,4,Eyes closed,0,5
+X2.V1.372,R372,X2,3,Healthy area,0,3
+X2.V1.771,R771,X2,4,Eyes closed,0,5
+X2.V1.15,R15,X2,5,Eyes open,0,5
+X8.V1.643,R643,X8,2,Tumor region,0,2
+X7.V1.91,R91,X7,5,Eyes open,0,5
+X14.V1.22,R22,X14,5,Eyes open,0,5
+X15.V1.393,R393,X15,2,Tumor region,0,3
+X8.V1.65,R65,X8,5,Eyes open,0,5
+X1.V1.962,R962,X1,3,Healthy area,0,3
+X15.V1.564,R564,X15,1,Seizure,1,1
+X17.V1.973,R973,X17,2,Tumor region,0,3
+X21.V1.35,R35,X21,5,Eyes open,0,5
+X4.V1.910,R910,X4,4,Eyes closed,0,4
+X14.V1.333,R333,X14,2,Tumor region,0,3
+X13.V1.143,R143,X13,2,Tumor region,0,3
+X7.V1.123,R123,X7,2,Tumor region,0,2
+X7.V1.712,R712,X7,3,Healthy area,0,2
+X13.V1.65,R65,X13,5,Eyes open,0,5
+X2.V1.93,R93,X2,5,Eyes open,0,5
+X20.V1.274,R274,X20,1,Seizure,1,1
+X1.V1.953,R953,X1,2,Tumor region,0,2
+X3.V1.482,R482,X3,3,Healthy area,0,2
+X2.V1.102,R102,X2,3,Healthy area,0,3
+X6.V1.93,R93,X6,5,Eyes open,0,5
+X18.V1.424,R424,X18,1,Seizure,1,1
+X15.V1.403,R403,X15,2,Tumor region,0,2
+X12.V1.271,R271,X12,4,Eyes closed,0,4
+X21.V1.834,R834,X21,1,Seizure,1,2
+X1.V1.284,R284,X1,1,Seizure,1,2
+X7.V1.232,R232,X7,3,Healthy area,0,3
+X10.V1.153,R153,X10,2,Tumor region,0,3
+X14.V1.702,R702,X14,3,Healthy area,0,5
+X4.V1.271,R271,X4,4,Eyes closed,0,4
+X14.V1.151,R151,X14,4,Eyes closed,0,5
+X23.V1.321,R321,X23,4,Eyes closed,0,5
+X10.V1.293,R293,X10,2,Tumor region,0,2
+X16.V1.815,R815,X16,2,Tumor region,0,2
+X11.V1.592,R592,X11,3,Healthy area,0,3
+X12.V1.302,R302,X12,3,Healthy area,0,2
+X3.V1.44,R44,X3,5,Eyes open,0,5
+X18.V1.383,R383,X18,2,Tumor region,0,2
+X6.V1.643,R643,X6,2,Tumor region,0,5
+X18.V1.58,R58,X18,5,Eyes open,0,4
+X16.V1.611,R611,X16,4,Eyes closed,0,4
+X20.V1.710,R710,X20,4,Eyes closed,0,4
+X14.V1.511,R511,X14,4,Eyes closed,0,5
+X13.V1.631,R631,X13,4,Eyes closed,0,4
+X15.V1.884,R884,X15,1,Seizure,1,1
+X6.V1.251,R251,X6,4,Eyes closed,0,4
+X10.V1.62,R62,X10,5,Eyes open,0,5
+X14.V1.564,R564,X14,1,Seizure,1,1
+X22.V1.123,R123,X22,2,Tumor region,0,3
+X7.V1.23,R23,X7,5,Eyes open,0,5
+X2.V1.973,R973,X2,2,Tumor region,0,2
+X16.V1.15,R15,X16,5,Eyes open,0,5
+X10.V1.331,R331,X10,4,Eyes closed,0,4
+X5.V1.151,R151,X5,4,Eyes closed,0,4
+X8.V1.271,R271,X8,4,Eyes closed,0,4
+X10.V1.232,R232,X10,3,Healthy area,0,2
+X3.V1.762,R762,X3,3,Healthy area,0,4
+X2.V1.271,R271,X2,4,Eyes closed,0,4
+X4.V1.284,R284,X4,1,Seizure,1,1
+X22.V1.102,R102,X22,3,Healthy area,0,2
+X5.V1.554,R554,X5,1,Seizure,1,1
+X21.V1.252,R252,X21,3,Healthy area,0,3
+X12.V1.217,R217,X12,1,Seizure,1,1
+X19.V1.331,R331,X19,4,Eyes closed,0,4
+X3.V1.281,R281,X3,4,Eyes closed,0,5
+X12.V1.351,R351,X12,4,Eyes closed,0,5
+X15.V1.422,R422,X15,3,Healthy area,0,2
+X22.V1.62,R62,X22,5,Eyes open,0,5
+X1.V1.482,R482,X1,3,Healthy area,0,4
+X19.V1.611,R611,X19,4,Eyes closed,0,4
+X19.V1.815,R815,X19,2,Tumor region,0,2
+X22.V1.304,R304,X22,1,Seizure,1,1
+X22.V1.424,R424,X22,1,Seizure,1,1
+X19.V1.631,R631,X19,4,Eyes closed,0,4
+X21.V1.611,R611,X21,4,Eyes closed,0,4
+X14.V1.421,R421,X14,4,Eyes closed,0,4
+X5.V1.973,R973,X5,2,Tumor region,0,3
+X3.V1.973,R973,X3,2,Tumor region,0,3
+X18.V1.482,R482,X18,3,Healthy area,0,2
+X23.V1.304,R304,X23,1,Seizure,1,1
+X21.V1.393,R393,X21,2,Tumor region,0,2
+X22.V1.403,R403,X22,2,Tumor region,0,3
+X12.V1.422,R422,X12,3,Healthy area,0,3
+X5.V1.23,R23,X5,5,Eyes open,0,5
+X19.V1.58,R58,X19,5,Eyes open,0,2
+X21.V1.902,R902,X21,3,Healthy area,0,1
+X2.V1.631,R631,X2,4,Eyes closed,0,4
+X22.V1.50,R50,X22,5,Eyes open,0,5
+X8.V1.86,R86,X8,5,Eyes open,0,5
+X1.V1.12,R12,X1,5,Eyes open,0,5
+X18.V1.153,R153,X18,2,Tumor region,0,2
+X21.V1.771,R771,X21,4,Eyes closed,0,4
+X3.V1.91,R91,X3,5,Eyes open,0,2
+X22.V1.973,R973,X22,2,Tumor region,0,2
+X4.V1.403,R403,X4,2,Tumor region,0,3
+X10.V1.910,R910,X10,4,Eyes closed,0,4
+X4.V1.62,R62,X4,5,Eyes open,0,5
+X19.V1.913,R913,X19,3,Healthy area,0,3
+X10.V1.403,R403,X10,2,Tumor region,0,2
+X15.V1.713,R713,X15,3,Healthy area,0,3
+X21.V1.483,R483,X21,2,Tumor region,0,3
+X19.V1.541,R541,X19,4,Eyes closed,0,5
+X2.V1.421,R421,X2,4,Eyes closed,0,4
+X22.V1.271,R271,X22,4,Eyes closed,0,4
+X8.V1.304,R304,X8,1,Seizure,1,1
+X6.V1.884,R884,X6,1,Seizure,1,1
+X13.V1.383,R383,X13,2,Tumor region,0,3
+X10.V1.702,R702,X10,3,Healthy area,0,3
+X13.V1.252,R252,X13,3,Healthy area,0,3
+X22.V1.281,R281,X22,4,Eyes closed,0,4
+X11.V1.541,R541,X11,4,Eyes closed,0,5
+X16.V1.383,R383,X16,2,Tumor region,0,3
+X19.V1.582,R582,X19,3,Healthy area,0,3
+X18.V1.661,R661,X18,4,Eyes closed,0,4
+X4.V1.924,R924,X4,1,Seizure,1,1
+X1.V1.973,R973,X1,2,Tumor region,0,3
+X21.V1.123,R123,X21,2,Tumor region,0,3
+X4.V1.193,R193,X4,2,Tumor region,0,3
+X9.V1.951,R951,X9,4,Eyes closed,0,4
+X20.V1.86,R86,X20,5,Eyes open,0,5
+X17.V1.815,R815,X17,2,Tumor region,0,2
+X9.V1.643,R643,X9,2,Tumor region,0,2
+X13.V1.554,R554,X13,1,Seizure,1,1
+X17.V1.592,R592,X17,3,Healthy area,0,2
+X13.V1.592,R592,X13,3,Healthy area,0,3
+X6.V1.874,R874,X6,1,Seizure,1,1
+X10.V1.771,R771,X10,4,Eyes closed,0,4
+X3.V1.631,R631,X3,4,Eyes closed,0,4
+X7.V1.331,R331,X7,4,Eyes closed,0,4
+X4.V1.815,R815,X4,2,Tumor region,0,3
+X5.V1.2,R2,X5,5,Eyes open,0,5
+X17.V1.62,R62,X17,5,Eyes open,0,4
+X15.V1.284,R284,X15,1,Seizure,1,1
+X5.V1.321,R321,X5,4,Eyes closed,0,5
+X7.V1.734,R734,X7,1,Seizure,1,1
+X15.V1.951,R951,X15,4,Eyes closed,0,4
+X22.V1.58,R58,X22,5,Eyes open,0,5
+X1.V1.252,R252,X1,3,Healthy area,0,3
+X20.V1.232,R232,X20,3,Healthy area,0,3
+X18.V1.913,R913,X18,3,Healthy area,0,3
+X17.V1.571,R571,X17,4,Eyes closed,0,4
+X16.V1.333,R333,X16,2,Tumor region,0,3
+X1.V1.733,R733,X1,2,Tumor region,0,2
+X1.V1.23,R23,X1,5,Eyes open,0,5
+X7.V1.284,R284,X7,1,Seizure,1,1
+X11.V1.554,R554,X11,1,Seizure,1,2
+X4.V1.913,R913,X4,3,Healthy area,0,3
+X21.V1.302,R302,X21,3,Healthy area,0,2
+X5.V1.116,R116,X5,1,Seizure,1,1
+X8.V1.151,R151,X8,4,Eyes closed,0,4
+X8.V1.62,R62,X8,5,Eyes open,0,5
+X10.V1.351,R351,X10,4,Eyes closed,0,4
+X12.V1.123,R123,X12,2,Tumor region,0,2
+X23.V1.111,R111,X23,4,Eyes closed,0,5
+X15.V1.482,R482,X15,3,Healthy area,0,2
+X19.V1.153,R153,X19,2,Tumor region,0,5
+X7.V1.710,R710,X7,4,Eyes closed,0,5
+X22.V1.762,R762,X22,3,Healthy area,0,3
+X19.V1.403,R403,X19,2,Tumor region,0,3
+X6.V1.973,R973,X6,2,Tumor region,0,2
+X9.V1.664,R664,X9,1,Seizure,1,1
+X22.V1.372,R372,X22,3,Healthy area,0,3
+X1.V1.643,R643,X1,2,Tumor region,0,5
+X2.V1.884,R884,X2,1,Seizure,1,1
+X4.V1.281,R281,X4,4,Eyes closed,0,4
+X5.V1.333,R333,X5,2,Tumor region,0,2
+X11.V1.764,R764,X11,1,Seizure,1,1
+X14.V1.917,R917,X14,1,Seizure,1,1
+X2.V1.664,R664,X2,1,Seizure,1,1
+X18.V1.15,R15,X18,5,Eyes open,0,5
+X5.V1.62,R62,X5,5,Eyes open,0,2
+X2.V1.35,R35,X2,5,Eyes open,0,5
+X16.V1.116,R116,X16,1,Seizure,1,1
+X9.V1.713,R713,X9,3,Healthy area,0,2
+X1.V1.62,R62,X1,5,Eyes open,0,5
+X6.V1.383,R383,X6,2,Tumor region,0,3
+X4.V1.710,R710,X4,4,Eyes closed,0,4
+X11.V1.421,R421,X11,4,Eyes closed,0,5
+X8.V1.764,R764,X8,1,Seizure,1,1
+X18.V1.274,R274,X18,1,Seizure,1,1
+X7.V1.951,R951,X7,4,Eyes closed,0,4
+X13.V1.415,R415,X13,2,Tumor region,0,2
+X5.V1.611,R611,X5,4,Eyes closed,0,4
+X9.V1.702,R702,X9,3,Healthy area,0,2
+X14.V1.232,R232,X14,3,Healthy area,0,3
+X20.V1.333,R333,X20,2,Tumor region,0,2
+X4.V1.874,R874,X4,1,Seizure,1,1
+X15.V1.917,R917,X15,1,Seizure,1,1
+X12.V1.910,R910,X12,4,Eyes closed,0,4
+X20.V1.702,R702,X20,3,Healthy area,0,2
+X9.V1.710,R710,X9,4,Eyes closed,0,2
+X21.V1.861,R861,X21,4,Eyes closed,0,4
+X12.V1.23,R23,X12,5,Eyes open,0,5
+X21.V1.564,R564,X21,1,Seizure,1,1
+X23.V1.333,R333,X23,2,Tumor region,0,3
+X10.V1.643,R643,X10,2,Tumor region,0,2
+X16.V1.702,R702,X16,3,Healthy area,0,3
+X16.V1.93,R93,X16,5,Eyes open,0,5
+X20.V1.483,R483,X20,2,Tumor region,0,3
+X4.V1.963,R963,X4,2,Tumor region,0,2
+X7.V1.86,R86,X7,5,Eyes open,0,5
+X2.V1.123,R123,X2,2,Tumor region,0,3
+X17.V1.664,R664,X17,1,Seizure,1,1
+X14.V1.116,R116,X14,1,Seizure,1,1
+X12.V1.22,R22,X12,5,Eyes open,0,5
+X12.V1.304,R304,X12,1,Seizure,1,1
+X15.V1.22,R22,X15,5,Eyes open,0,5
+X2.V1.56,R56,X2,5,Eyes open,0,5
+X13.V1.734,R734,X13,1,Seizure,1,3
+X22.V1.65,R65,X22,5,Eyes open,0,5
+X15.V1.13,R13,X15,5,Eyes open,0,4
+X7.V1.582,R582,X7,3,Healthy area,0,3
+X2.V1.193,R193,X2,2,Tumor region,0,3
+X9.V1.912,R912,X9,3,Healthy area,0,3
+X5.V1.582,R582,X5,3,Healthy area,0,3
+X13.V1.193,R193,X13,2,Tumor region,0,2
+X11.V1.710,R710,X11,4,Eyes closed,0,4
+X22.V1.93,R93,X22,5,Eyes open,0,5
+X5.V1.55,R55,X5,5,Eyes open,0,5
+X11.V1.453,R453,X11,2,Tumor region,0,3
+X5.V1.35,R35,X5,5,Eyes open,0,5
+X8.V1.104,R104,X8,1,Seizure,1,1
+X11.V1.762,R762,X11,3,Healthy area,0,3
+X23.V1.564,R564,X23,1,Seizure,1,1
+X14.V1.104,R104,X14,1,Seizure,1,1
+X21.V1.963,R963,X21,2,Tumor region,0,2
+X18.V1.483,R483,X18,2,Tumor region,0,2
+X5.V1.702,R702,X5,3,Healthy area,0,2
+X16.V1.86,R86,X16,5,Eyes open,0,5
+X21.V1.25,R25,X21,5,Eyes open,0,3
+X22.V1.951,R951,X22,4,Eyes closed,0,4
+X22.V1.702,R702,X22,3,Healthy area,0,3
+X3.V1.415,R415,X3,2,Tumor region,0,3
+X15.V1.143,R143,X15,2,Tumor region,0,2
+X19.V1.252,R252,X19,3,Healthy area,0,3
+X3.V12,MISS_V12,X3,3,Healthy area,0,2
+X2.V1.643,R643,X2,2,Tumor region,0,2
+X12.V1.541,R541,X12,4,Eyes closed,0,5
+X7.V1.102,R102,X7,3,Healthy area,0,2
+X6.V1.913,R913,X6,3,Healthy area,0,3
+X18.V1.56,R56,X18,5,Eyes open,0,5
+X5.V1.12,R12,X5,5,Eyes open,0,3
+X13.V1.661,R661,X13,4,Eyes closed,0,4
+X6.V1.924,R924,X6,1,Seizure,1,1
+X13.V1.562,R562,X13,3,Healthy area,0,2
+X16.V1.874,R874,X16,1,Seizure,1,1
+X2.V1.854,R854,X2,1,Seizure,1,1
+X23.V1.710,R710,X23,4,Eyes closed,0,5
+X16.V1.102,R102,X16,3,Healthy area,0,2
+X23.V1.424,R424,X23,1,Seizure,1,1
+X2.V1.104,R104,X2,1,Seizure,1,1
+X6.V1.86,R86,X6,5,Eyes open,0,5
+X13.V1.372,R372,X13,3,Healthy area,0,3
+X16.V1.58,R58,X16,5,Eyes open,0,2
+X6.V1.153,R153,X6,2,Tumor region,0,2
+X9.V1.582,R582,X9,3,Healthy area,0,2
+X3.V1.421,R421,X3,4,Eyes closed,0,5
+X17.V1.321,R321,X17,4,Eyes closed,0,4
+X20.V1.293,R293,X20,2,Tumor region,0,2
+X4.V1.111,R111,X4,4,Eyes closed,0,4
+X12.V1.56,R56,X12,5,Eyes open,0,4
+X1.V1.771,R771,X1,4,Eyes closed,0,4
+X23.V1.917,R917,X23,1,Seizure,1,1
+X10.V1.193,R193,X10,2,Tumor region,0,2
+X15.V1.62,R62,X15,5,Eyes open,0,2
+X15.V1.2,R2,X15,5,Eyes open,0,5
+X8.V1.153,R153,X8,2,Tumor region,0,2
+X16.V1.912,R912,X16,3,Healthy area,0,3
+X19.V1.86,R86,X19,5,Eyes open,0,5
+X22.V1.913,R913,X22,3,Healthy area,0,5
+X19.V1.65,R65,X19,5,Eyes open,0,5
+X22.V1.910,R910,X22,4,Eyes closed,0,4
+X9.V1.143,R143,X9,2,Tumor region,0,3
+X15.V1.910,R910,X15,4,Eyes closed,0,4
+X6.V1.631,R631,X6,4,Eyes closed,0,4
+X20.V12,MISS_V12,X20,3,Healthy area,0,3
+X12.V1.912,R912,X12,3,Healthy area,0,3
+X7.V1.153,R153,X7,2,Tumor region,0,2
+X14.V1.102,R102,X14,3,Healthy area,0,2
+X8.V1.22,R22,X8,5,Eyes open,0,5
+X10.V1.924,R924,X10,1,Seizure,1,1
+X17.V1.515,R515,X17,2,Tumor region,0,3
+X17.V1.35,R35,X17,5,Eyes open,0,5
+X16.V1.424,R424,X16,1,Seizure,1,1
+X3.V1.564,R564,X3,1,Seizure,1,1
+X2.V1.762,R762,X2,3,Healthy area,0,2
+X22.V1.91,R91,X22,5,Eyes open,0,2
+X7.V1.902,R902,X7,3,Healthy area,0,3
+X3.V1.271,R271,X3,4,Eyes closed,0,4
+X10.V1.712,R712,X10,3,Healthy area,0,3
+X20.V1.564,R564,X20,1,Seizure,1,1
+X21.V1.924,R924,X21,1,Seizure,1,1
+X20.V1.13,R13,X20,5,Eyes open,0,5
+X14.V1.321,R321,X14,4,Eyes closed,0,5
+X10.V1.902,R902,X10,3,Healthy area,0,1
+X2.V1.281,R281,X2,4,Eyes closed,0,5
+X4.V1.564,R564,X4,1,Seizure,1,1
+X11.V1.910,R910,X11,4,Eyes closed,0,4
+X13.V1.86,R86,X13,5,Eyes open,0,5
+X3.V1.274,R274,X3,1,Seizure,1,1
+X15.V1.874,R874,X15,1,Seizure,1,1
+X9.V1.771,R771,X9,4,Eyes closed,0,5
+X18.V1.631,R631,X18,4,Eyes closed,0,4
+X17.V1.372,R372,X17,3,Healthy area,0,3
+X19.V1.50,R50,X19,5,Eyes open,0,5
+X23.V1.973,R973,X23,2,Tumor region,0,3
+X18.V1.22,R22,X18,5,Eyes open,0,5
+X15.V1.834,R834,X15,1,Seizure,1,3
+X12.V1.963,R963,X12,2,Tumor region,0,2
+X12.V1.973,R973,X12,2,Tumor region,0,3
+X17.V1.631,R631,X17,4,Eyes closed,0,4
+X23.V1.55,R55,X23,5,Eyes open,0,5
+X16.V1.771,R771,X16,4,Eyes closed,0,4
+X13.V1.354,R354,X13,1,Seizure,1,1
+X7.V1.62,R62,X7,5,Eyes open,0,5
+X5.V1.541,R541,X5,4,Eyes closed,0,5
+X22.V1.331,R331,X22,4,Eyes closed,0,4
+X12.V1.354,R354,X12,1,Seizure,1,1
+X17.V1.55,R55,X17,5,Eyes open,0,4
+X19.V1.884,R884,X19,1,Seizure,1,1
+X18.V12,MISS_V12,X18,3,Healthy area,0,2
+X8.V1.664,R664,X8,1,Seizure,1,1
+X14.V1.483,R483,X14,2,Tumor region,0,3
+X18.V1.2,R2,X18,5,Eyes open,0,4
+X16.V1.834,R834,X16,1,Seizure,1,3
+X13.V1.15,R15,X13,5,Eyes open,0,5
+X3.V1.104,R104,X3,1,Seizure,1,1
+X9.V1.351,R351,X9,4,Eyes closed,0,5
+X9.V1.511,R511,X9,4,Eyes closed,0,5
+X6.V1.834,R834,X6,1,Seizure,1,1
+X23.V1.415,R415,X23,2,Tumor region,0,3
+X2.V1.151,R151,X2,4,Eyes closed,0,5
+X7.V1.422,R422,X7,3,Healthy area,0,3
+X15.V1.592,R592,X15,3,Healthy area,0,3
+X17.V1.7,R7,X17,5,Eyes open,0,5
+X4.V1.274,R274,X4,1,Seizure,1,1
+X5.V1.252,R252,X5,3,Healthy area,0,3
+X2.V1.902,R902,X2,3,Healthy area,0,4
+X2.V1.12,R12,X2,5,Eyes open,0,5
+X8.V1.762,R762,X8,3,Healthy area,0,3
+X9.V1.952,R952,X9,3,Healthy area,0,3
+X16.V1.2,R2,X16,5,Eyes open,0,5
+X11.V1.65,R65,X11,5,Eyes open,0,5
+X5.V1.710,R710,X5,4,Eyes closed,0,4
+X23.V1.762,R762,X23,3,Healthy area,0,4
+X17.V1.65,R65,X17,5,Eyes open,0,5
+X23.V1.634,R634,X23,1,Seizure,1,1
+X9.V1.415,R415,X9,2,Tumor region,0,3
+X19.V1.910,R910,X19,4,Eyes closed,0,4
+X21.V1.884,R884,X21,1,Seizure,1,1
+X14.V1.913,R913,X14,3,Healthy area,0,3
+X10.V1.274,R274,X10,1,Seizure,1,1
+X19.V1.281,R281,X19,4,Eyes closed,0,4
+X2.V1.963,R963,X2,2,Tumor region,0,2
+X6.V1.564,R564,X6,1,Seizure,1,1
+X16.V1.351,R351,X16,4,Eyes closed,0,4
+X8.V1.403,R403,X8,2,Tumor region,0,3
+X15.V1.424,R424,X15,1,Seizure,1,1
+X22.V1.217,R217,X22,1,Seizure,1,1
+X11.V1.302,R302,X11,3,Healthy area,0,2
+X10.V1.251,R251,X10,4,Eyes closed,0,4
+X11.V1.271,R271,X11,4,Eyes closed,0,3
+X21.V1.7,R7,X21,5,Eyes open,0,5
+X4.V1.973,R973,X4,2,Tumor region,0,3
+X21.V1.664,R664,X21,1,Seizure,1,1
+X9.V1.422,R422,X9,3,Healthy area,0,3
+X22.V1.354,R354,X22,1,Seizure,1,1
+X16.V1.252,R252,X16,3,Healthy area,0,3
+X4.V1.422,R422,X4,3,Healthy area,0,2
+X22.V1.771,R771,X22,4,Eyes closed,0,5
+X19.V1.271,R271,X19,4,Eyes closed,0,5
+X9.V1.232,R232,X9,3,Healthy area,0,3
+X19.V1.643,R643,X19,2,Tumor region,0,5
+X17.V1.123,R123,X17,2,Tumor region,0,2
+X7.V1.50,R50,X7,5,Eyes open,0,5
+X20.V1.854,R854,X20,1,Seizure,1,1
+X22.V1.924,R924,X22,1,Seizure,1,1
+X18.V1.421,R421,X18,4,Eyes closed,0,4
+X16.V1.44,R44,X16,5,Eyes open,0,5
+X3.V1.515,R515,X3,2,Tumor region,0,2
+X1.V1.271,R271,X1,4,Eyes closed,0,4
+X5.V1.86,R86,X5,5,Eyes open,0,5
+X22.V1.952,R952,X22,3,Healthy area,0,3
+X17.V1.331,R331,X17,4,Eyes closed,0,4
+X16.V1.453,R453,X16,2,Tumor region,0,2
+X13.V1.56,R56,X13,5,Eyes open,0,5
+X10.V1.2,R2,X10,5,Eyes open,0,4
+X17.V1.713,R713,X17,3,Healthy area,0,3
+X7.V1.251,R251,X7,4,Eyes closed,0,4
+X19.V1.854,R854,X19,1,Seizure,1,1
+X23.V1.331,R331,X23,4,Eyes closed,0,4
+X20.V1.482,R482,X20,3,Healthy area,0,3
+X9.V1.15,R15,X9,5,Eyes open,0,5
+X10.V1.415,R415,X10,2,Tumor region,0,3
+X12.V1.403,R403,X12,2,Tumor region,0,2
+X1.V1.424,R424,X1,1,Seizure,1,3
+X14.V1.924,R924,X14,1,Seizure,1,1
+X7.V1.403,R403,X7,2,Tumor region,0,2
+X15.V1.734,R734,X15,1,Seizure,1,1
+X22.V1.592,R592,X22,3,Healthy area,0,3
+X5.V1.232,R232,X5,3,Healthy area,0,3
+X21.V1.973,R973,X21,2,Tumor region,0,3
+X1.V1.193,R193,X1,2,Tumor region,0,2
+X16.V1.415,R415,X16,2,Tumor region,0,2
+X12.V1.86,R86,X12,5,Eyes open,0,4
+X10.V1.217,R217,X10,1,Seizure,1,1
+X1.V1.151,R151,X1,4,Eyes closed,0,4
+X7.V1.252,R252,X7,3,Healthy area,0,2
+X17.V1.421,R421,X17,4,Eyes closed,0,5
+X4.V1.93,R93,X4,5,Eyes open,0,5
+X7.V1.634,R634,X7,1,Seizure,1,1
+X10.V1.743,R743,X10,2,Tumor region,0,2
+X16.V1.55,R55,X16,5,Eyes open,0,4
+X17.V1.743,R743,X17,2,Tumor region,0,3
+X18.V1.193,R193,X18,2,Tumor region,0,2
+X4.V1.35,R35,X4,5,Eyes open,0,5
+X7.V1.453,R453,X7,2,Tumor region,0,2
+X17.V1.562,R562,X17,3,Healthy area,0,3
+X12.V1.102,R102,X12,3,Healthy area,0,3
+X2.V1.55,R55,X2,5,Eyes open,0,5
+X22.V1.13,R13,X22,5,Eyes open,0,3
+X17.V1.884,R884,X17,1,Seizure,1,1
+X14.V1.304,R304,X14,1,Seizure,1,1
+X10.V1.104,R104,X10,1,Seizure,1,1
+X15.V1.762,R762,X15,3,Healthy area,0,3
+X14.V1.424,R424,X14,1,Seizure,1,2
+X22.V1.333,R333,X22,2,Tumor region,0,3
+X15.V1.415,R415,X15,2,Tumor region,0,3
+X2.V1.482,R482,X2,3,Healthy area,0,3
+X14.V1.44,R44,X14,5,Eyes open,0,5
+X22.V1.151,R151,X22,4,Eyes closed,0,5
+X22.V1.453,R453,X22,2,Tumor region,0,5
+X12.V1.415,R415,X12,2,Tumor region,0,3
+X23.V1.912,R912,X23,3,Healthy area,0,2
+X16.V1.50,R50,X16,5,Eyes open,0,5
+X14.V1.403,R403,X14,2,Tumor region,0,3
+X13.V1.151,R151,X13,4,Eyes closed,0,5
+X8.V1.834,R834,X8,1,Seizure,1,2
+X5.V1.910,R910,X5,4,Eyes closed,0,4
+X1.V1.554,R554,X1,1,Seizure,1,1
+X1.V1.713,R713,X1,3,Healthy area,0,3
+X10.V12,MISS_V12,X10,3,Healthy area,0,2
+X13.V1.104,R104,X13,1,Seizure,1,1
+X14.V1.582,R582,X14,3,Healthy area,0,3
+X16.V1.973,R973,X16,2,Tumor region,0,2
+X10.V1.611,R611,X10,4,Eyes closed,0,4
+X6.V1.55,R55,X6,5,Eyes open,0,5
+X8.V1.554,R554,X8,1,Seizure,1,1
+X16.V1.12,R12,X16,5,Eyes open,0,5
+X9.V1.91,R91,X9,5,Eyes open,0,5
+X21.V1.2,R2,X21,5,Eyes open,0,4
+X14.V1.2,R2,X14,5,Eyes open,0,5
+X8.V1.634,R634,X8,1,Seizure,1,1
+X10.V1.123,R123,X10,2,Tumor region,0,2
+X23.V1.193,R193,X23,2,Tumor region,0,3
+X16.V1.631,R631,X16,4,Eyes closed,0,4
+X18.V1.712,R712,X18,3,Healthy area,0,3
+X1.V1.354,R354,X1,1,Seizure,1,1
+X1.V1.143,R143,X1,2,Tumor region,0,3
+X10.V1.58,R58,X10,5,Eyes open,0,5
+X20.V1.952,R952,X20,3,Healthy area,0,3
+X12.V1.953,R953,X12,2,Tumor region,0,2
+X18.V1.953,R953,X18,2,Tumor region,0,2
+X19.V12,MISS_V12,X19,3,Healthy area,0,3
+X22.V1.351,R351,X22,4,Eyes closed,0,4
+X2.V1.710,R710,X2,4,Eyes closed,0,5
+X11.V1.44,R44,X11,5,Eyes open,0,5
+X14.V1.293,R293,X14,2,Tumor region,0,2
+X20.V1.281,R281,X20,4,Eyes closed,0,5
+X6.V1.952,R952,X6,3,Healthy area,0,2
+X2.V1.13,R13,X2,5,Eyes open,0,3
+X9.V1.924,R924,X9,1,Seizure,1,1
+X4.V1.354,R354,X4,1,Seizure,1,1
+X7.V1.65,R65,X7,5,Eyes open,0,5
+X2.V1.354,R354,X2,1,Seizure,1,1
+X19.V1.424,R424,X19,1,Seizure,1,1
+X8.V1.23,R23,X8,5,Eyes open,0,5
+X20.V1.304,R304,X20,1,Seizure,1,1
+X16.V1.304,R304,X16,1,Seizure,1,1
+X10.V1.60,R60,X10,5,Eyes open,0,4
+X9.V1.252,R252,X9,3,Healthy area,0,3
+X2.V1.953,R953,X2,2,Tumor region,0,2
+X16.V1.861,R861,X16,4,Eyes closed,0,4
+X14.V1.554,R554,X14,1,Seizure,1,1
+X16.V1.664,R664,X16,1,Seizure,1,1
+X15.V1.86,R86,X15,5,Eyes open,0,5
+X14.V1.571,R571,X14,4,Eyes closed,0,4
+X2.V1.541,R541,X2,4,Eyes closed,0,5
+X13.V1.393,R393,X13,2,Tumor region,0,3
+X11.V1.924,R924,X11,1,Seizure,1,1
+X13.V1.482,R482,X13,3,Healthy area,0,2
+X17.V1.143,R143,X17,2,Tumor region,0,2
+X12.V1.734,R734,X12,1,Seizure,1,1
+X15.V1.643,R643,X15,2,Tumor region,0,4
+X12.V1.713,R713,X12,3,Healthy area,0,2
+X10.V1.562,R562,X10,3,Healthy area,0,3
+X8.V1.962,R962,X8,3,Healthy area,0,3
+X12.V1.562,R562,X12,3,Healthy area,0,3
+X15.V1.93,R93,X15,5,Eyes open,0,4
+X1.V1.861,R861,X1,4,Eyes closed,0,4
+X3.V1.713,R713,X3,3,Healthy area,0,2
+X5.V1.393,R393,X5,2,Tumor region,0,3
+X20.V1.153,R153,X20,2,Tumor region,0,5
+X20.V1.643,R643,X20,2,Tumor region,0,3
+X13.V1.284,R284,X13,1,Seizure,1,1
+X23.V1.483,R483,X23,2,Tumor region,0,3
+X21.V1.383,R383,X21,2,Tumor region,0,3
+X11.V1.952,R952,X11,3,Healthy area,0,4
+X19.V1.562,R562,X19,3,Healthy area,0,2
+X22.V1.104,R104,X22,1,Seizure,1,1
+X5.V1.217,R217,X5,1,Seizure,1,1
+X12.V1.251,R251,X12,4,Eyes closed,0,5
+X22.V1.421,R421,X22,4,Eyes closed,0,5
+X4.V1.415,R415,X4,2,Tumor region,0,3
+X13.V1.664,R664,X13,1,Seizure,1,1
+X1.V1.86,R86,X1,5,Eyes open,0,5
+X2.V1.912,R912,X2,3,Healthy area,0,3
+X22.V1.963,R963,X22,2,Tumor region,0,2
+X13.V1.702,R702,X13,3,Healthy area,0,3
+X6.V1.963,R963,X6,2,Tumor region,0,2
+X19.V1.351,R351,X19,4,Eyes closed,0,4
+X23.V1.58,R58,X23,5,Eyes open,0,5
+X6.V1.193,R193,X6,2,Tumor region,0,3
+X12.V1.771,R771,X12,4,Eyes closed,0,4
+X8.V1.917,R917,X8,1,Seizure,1,1
+X14.V1.734,R734,X14,1,Seizure,1,1
+X7.V1.963,R963,X7,2,Tumor region,0,4
+X12.V1.571,R571,X12,4,Eyes closed,0,4
+X20.V1.271,R271,X20,4,Eyes closed,0,4
+X4.V1.2,R2,X4,5,Eyes open,0,4
+X18.V1.713,R713,X18,3,Healthy area,0,2
+X14.V1.712,R712,X14,3,Healthy area,0,3
+X5.V1.963,R963,X5,2,Tumor region,0,2
+X21.V1.734,R734,X21,1,Seizure,1,3
+X8.V1.710,R710,X8,4,Eyes closed,0,5
+X19.V1.321,R321,X19,4,Eyes closed,0,4
+X4.V1.592,R592,X4,3,Healthy area,0,3
+X23.V1.93,R93,X23,5,Eyes open,0,5
+X17.V1.284,R284,X17,1,Seizure,1,1
+X4.V1.743,R743,X4,2,Tumor region,0,2
+X9.V1.354,R354,X9,1,Seizure,1,1
+X1.V1.515,R515,X1,2,Tumor region,0,3
+X20.V1.56,R56,X20,5,Eyes open,0,2
+X10.V1.93,R93,X10,5,Eyes open,0,5
+X21.V1.304,R304,X21,1,Seizure,1,1
+X2.V1.274,R274,X2,1,Seizure,1,1
+X20.V1.453,R453,X20,2,Tumor region,0,5
+X9.V1.854,R854,X9,1,Seizure,1,1
+X10.V1.25,R25,X10,5,Eyes open,0,5
+X6.V1.50,R50,X6,5,Eyes open,0,5
+X14.V1.25,R25,X14,5,Eyes open,0,5
+X9.V1.304,R304,X9,1,Seizure,1,1
+X20.V1.151,R151,X20,4,Eyes closed,0,5
+X8.V1.713,R713,X8,3,Healthy area,0,2
+X9.V1.571,R571,X9,4,Eyes closed,0,4
+X3.V1.592,R592,X3,3,Healthy area,0,3
+X16.V1.854,R854,X16,1,Seizure,1,1
+X13.V1.293,R293,X13,2,Tumor region,0,2
+X6.V1.22,R22,X6,5,Eyes open,0,5
+X22.V1.874,R874,X22,1,Seizure,1,1
+X17.V1.710,R710,X17,4,Eyes closed,0,5
+X6.V1.354,R354,X6,1,Seizure,1,1
+X3.V1.634,R634,X3,1,Seizure,1,1
+X3.V1.393,R393,X3,2,Tumor region,0,3
+X18.V1.422,R422,X18,3,Healthy area,0,2
+X18.V1.284,R284,X18,1,Seizure,1,1
+X18.V1.25,R25,X18,5,Eyes open,0,5
+X7.V1.661,R661,X7,4,Eyes closed,0,4
+X15.V1.25,R25,X15,5,Eyes open,0,3
+X22.V1.383,R383,X22,2,Tumor region,0,3
+X21.V1.217,R217,X21,1,Seizure,1,1
+X22.V1.321,R321,X22,4,Eyes closed,0,4
+X20.V1.193,R193,X20,2,Tumor region,0,3
+X15.V1.815,R815,X15,2,Tumor region,0,3
+X5.V1.834,R834,X5,1,Seizure,1,2
+X12.V1.15,R15,X12,5,Eyes open,0,5
+X3.V1.422,R422,X3,3,Healthy area,0,3
+X17.V1.564,R564,X17,1,Seizure,1,1
+X20.V1.372,R372,X20,3,Healthy area,0,3
+X9.V1.874,R874,X9,1,Seizure,1,1
+X8.V1.912,R912,X8,3,Healthy area,0,3
+X7.V1.424,R424,X7,1,Seizure,1,1
+X17.V1.734,R734,X17,1,Seizure,1,1
+X18.V1.515,R515,X18,2,Tumor region,0,3
+X8.V1.952,R952,X8,3,Healthy area,0,3
+X20.V1.924,R924,X20,1,Seizure,1,1
+X10.V1.151,R151,X10,4,Eyes closed,0,4
+X7.V1.913,R913,X7,3,Healthy area,0,3
+X8.V1.111,R111,X8,4,Eyes closed,0,4
+X6.V1.331,R331,X6,4,Eyes closed,0,4
+X2.V1.415,R415,X2,2,Tumor region,0,3
+X15.V1.733,R733,X15,2,Tumor region,0,4
+X8.V1.482,R482,X8,3,Healthy area,0,2
+X5.V1.123,R123,X5,2,Tumor region,0,3
+X16.V1.962,R962,X16,3,Healthy area,0,3
+X3.V1.953,R953,X3,2,Tumor region,0,2
+X5.V1.421,R421,X5,4,Eyes closed,0,5
+X13.V1.116,R116,X13,1,Seizure,1,1
+X6.V1.333,R333,X6,2,Tumor region,0,3
+X13.V1.963,R963,X13,2,Tumor region,0,2
+X7.V1.874,R874,X7,1,Seizure,1,1
+X13.V1.571,R571,X13,4,Eyes closed,0,4
+X9.V1.453,R453,X9,2,Tumor region,0,2
+X5.V1.274,R274,X5,1,Seizure,1,1
+X16.V1.153,R153,X16,2,Tumor region,0,2
+X5.V1.251,R251,X5,4,Eyes closed,0,4
+X16.V1.274,R274,X16,1,Seizure,1,1
+X21.V1.104,R104,X21,1,Seizure,1,1
+X10.V1.252,R252,X10,3,Healthy area,0,3
+X18.V1.963,R963,X18,2,Tumor region,0,2
+X22.V1.393,R393,X22,2,Tumor region,0,3
+X5.V1.93,R93,X5,5,Eyes open,0,5
+X17.V1.281,R281,X17,4,Eyes closed,0,5
+X10.V1.951,R951,X10,4,Eyes closed,0,4
+X15.V1.50,R50,X15,5,Eyes open,0,5
+X12.V1.55,R55,X12,5,Eyes open,0,5
+X19.V1.123,R123,X19,2,Tumor region,0,3
+X16.V1.483,R483,X16,2,Tumor region,0,3
+X19.V1.962,R962,X19,3,Healthy area,0,3
+X1.V1.564,R564,X1,1,Seizure,1,1
+X5.V1.664,R664,X5,1,Seizure,1,1
+X4.V1.321,R321,X4,4,Eyes closed,0,5
+X12.V1.611,R611,X12,4,Eyes closed,0,4
+X1.V1.913,R913,X1,3,Healthy area,0,3
+X5.V1.143,R143,X5,2,Tumor region,0,3
+X17.V1.91,R91,X17,5,Eyes open,0,4
+X19.V1.571,R571,X19,4,Eyes closed,0,4
+X10.V1.953,R953,X10,2,Tumor region,0,2
+X16.V1.193,R193,X16,2,Tumor region,0,3
+X13.V1.102,R102,X13,3,Healthy area,0,2
+X16.V1.281,R281,X16,4,Eyes closed,0,4
+X11.V1.713,R713,X11,3,Healthy area,0,2
+X14.V1.453,R453,X14,2,Tumor region,0,4
+X18.V1.44,R44,X18,5,Eyes open,0,5
+X1.V1.710,R710,X1,4,Eyes closed,0,5
+X20.V1.12,R12,X20,5,Eyes open,0,5
+X16.V1.143,R143,X16,2,Tumor region,0,2
+X23.V1.771,R771,X23,4,Eyes closed,0,4
+X3.V1.884,R884,X3,1,Seizure,1,1
+X1.V1.58,R58,X1,5,Eyes open,0,5
+X1.V1.884,R884,X1,1,Seizure,1,1
+X3.V1.734,R734,X3,1,Seizure,1,4
+X18.V1.55,R55,X18,5,Eyes open,0,5
+X13.V1.44,R44,X13,5,Eyes open,0,5
+X17.V1.274,R274,X17,1,Seizure,1,1
+X18.V1.331,R331,X18,4,Eyes closed,0,4
+X20.V1.592,R592,X20,3,Healthy area,0,3
+X22.V1.710,R710,X22,4,Eyes closed,0,4
+X2.V1.592,R592,X2,3,Healthy area,0,3
+X6.V1.771,R771,X6,4,Eyes closed,0,4
+X9.V1.217,R217,X9,1,Seizure,1,1
+X3.V1.111,R111,X3,4,Eyes closed,0,4
+X8.V1.193,R193,X8,2,Tumor region,0,3
+X8.V1.511,R511,X8,4,Eyes closed,0,5
+X8.V1.422,R422,X8,3,Healthy area,0,2
+X18.V1.962,R962,X18,3,Healthy area,0,3
+X2.V1.511,R511,X2,4,Eyes closed,0,4
+X14.V1.123,R123,X14,2,Tumor region,0,2
+X18.V1.123,R123,X18,2,Tumor region,0,3
+X22.V1.834,R834,X22,1,Seizure,1,4
+X21.V1.710,R710,X21,4,Eyes closed,0,4
+X7.V1.973,R973,X7,2,Tumor region,0,3
+X6.V1.217,R217,X6,1,Seizure,1,1
+X17.V1.44,R44,X17,5,Eyes open,0,5
+X15.V1.702,R702,X15,3,Healthy area,0,3
+X13.V1.483,R483,X13,2,Tumor region,0,3
+X21.V1.592,R592,X21,3,Healthy area,0,2
+X13.V1.834,R834,X13,1,Seizure,1,1
+X23.V1.861,R861,X23,4,Eyes closed,0,4
+X20.V1.951,R951,X20,4,Eyes closed,0,5
+X7.V1.713,R713,X7,3,Healthy area,0,3
+X22.V1.483,R483,X22,2,Tumor region,0,3
+X22.V1.415,R415,X22,2,Tumor region,0,2
+X3.V1.60,R60,X3,5,Eyes open,0,5
+X21.V1.372,R372,X21,3,Healthy area,0,3
+X21.V1.634,R634,X21,1,Seizure,1,1
+X18.V1.86,R86,X18,5,Eyes open,0,5
+X23.V1.734,R734,X23,1,Seizure,1,2
+X4.V1.511,R511,X4,4,Eyes closed,0,5
+X6.V1.252,R252,X6,3,Healthy area,0,3
+X11.V1.56,R56,X11,5,Eyes open,0,5
+X18.V1.372,R372,X18,3,Healthy area,0,3
+X17.V1.86,R86,X17,5,Eyes open,0,5
+X18.V1.571,R571,X18,4,Eyes closed,0,4
+X9.V1.973,R973,X9,2,Tumor region,0,2
+X13.V1.321,R321,X13,4,Eyes closed,0,5
+X18.V1.764,R764,X18,1,Seizure,1,1
+X16.V1.762,R762,X16,3,Healthy area,0,3
+X21.V1.193,R193,X21,2,Tumor region,0,3
+X11.V1.153,R153,X11,2,Tumor region,0,2
+X1.V1.93,R93,X1,5,Eyes open,0,5
+X23.V1.383,R383,X23,2,Tumor region,0,3
+X18.V1.91,R91,X18,5,Eyes open,0,5
+X7.V1.917,R917,X7,1,Seizure,1,1
+X17.V1.252,R252,X17,3,Healthy area,0,3
+X6.V1.23,R23,X6,5,Eyes open,0,5
+X8.V1.232,R232,X8,3,Healthy area,0,2
+X10.V1.22,R22,X10,5,Eyes open,0,5
+X15.V1.91,R91,X15,5,Eyes open,0,5
+X13.V1.55,R55,X13,5,Eyes open,0,5
+X5.V1.422,R422,X5,3,Healthy area,0,2
+X3.V1.12,R12,X3,5,Eyes open,0,5
+X3.V1.331,R331,X3,4,Eyes closed,0,4
+X1.V1.274,R274,X1,1,Seizure,1,1
+X22.V1.55,R55,X22,5,Eyes open,0,5
+X1.V1.611,R611,X1,4,Eyes closed,0,4
+X11.V1.962,R962,X11,3,Healthy area,0,3
+X17.V1.764,R764,X17,1,Seizure,1,4
+X13.V1.874,R874,X13,1,Seizure,1,1
+X3.V1.541,R541,X3,4,Eyes closed,0,5
+X18.V1.611,R611,X18,4,Eyes closed,0,4
+X8.V1.743,R743,X8,2,Tumor region,0,2
+X1.V1.13,R13,X1,5,Eyes open,0,5
+X4.V1.541,R541,X4,4,Eyes closed,0,5
+X19.V1.12,R12,X19,5,Eyes open,0,5
+X11.V1.902,R902,X11,3,Healthy area,0,3
+X16.V1.271,R271,X16,4,Eyes closed,0,4
+X13.V1.643,R643,X13,2,Tumor region,0,5
+X13.V1.93,R93,X13,5,Eyes open,0,5
+X21.V1.743,R743,X21,2,Tumor region,0,2
+X23.V1.354,R354,X23,1,Seizure,1,1
+X5.V1.643,R643,X5,2,Tumor region,0,2
+X10.V1.664,R664,X10,1,Seizure,1,1
+X14.V1.634,R634,X14,1,Seizure,1,1
+X6.V1.104,R104,X6,1,Seizure,1,1
+X6.V1.734,R734,X6,1,Seizure,1,4
+X21.V1.952,R952,X21,3,Healthy area,0,4
+X13.V1.2,R2,X13,5,Eyes open,0,4
+X7.V1.952,R952,X7,3,Healthy area,0,3
+X1.V1.116,R116,X1,1,Seizure,1,1
+X1.V1.383,R383,X1,2,Tumor region,0,3
+X15.V1.333,R333,X15,2,Tumor region,0,2
+X17.V1.50,R50,X17,5,Eyes open,0,5
+X15.V1.271,R271,X15,4,Eyes closed,0,4
+X20.V1.104,R104,X20,1,Seizure,1,1
+X15.V1.661,R661,X15,4,Eyes closed,0,1
+X12.V1.917,R917,X12,1,Seizure,1,1
+X9.V1.661,R661,X9,4,Eyes closed,0,4
+X2.V1.293,R293,X2,2,Tumor region,0,2
+X10.V1.354,R354,X10,1,Seizure,1,1
+X13.V1.884,R884,X13,1,Seizure,1,2
+X4.V1.58,R58,X4,5,Eyes open,0,3
+X16.V1.393,R393,X16,2,Tumor region,0,3
+X6.V1.902,R902,X6,3,Healthy area,0,5
+X16.V1.251,R251,X16,4,Eyes closed,0,4
+X23.V1.102,R102,X23,3,Healthy area,0,3
+X1.V1.910,R910,X1,4,Eyes closed,0,4
+X18.V1.592,R592,X18,3,Healthy area,0,3
+X3.V1.2,R2,X3,5,Eyes open,0,5
+X11.V1.884,R884,X11,1,Seizure,1,2
+X16.V1.151,R151,X16,4,Eyes closed,0,4
+X2.V1.815,R815,X2,2,Tumor region,0,2
+X2.V1.702,R702,X2,3,Healthy area,0,2
+X19.V1.116,R116,X19,1,Seizure,1,1
+X8.V1.582,R582,X8,3,Healthy area,0,3
+X21.V1.281,R281,X21,4,Eyes closed,0,5
+X14.V1.281,R281,X14,4,Eyes closed,0,4
+X17.V1.582,R582,X17,3,Healthy area,0,3
+X13.V1.951,R951,X13,4,Eyes closed,0,4
+X6.V1.25,R25,X6,5,Eyes open,0,5
+X14.V1.710,R710,X14,4,Eyes closed,0,5
+X6.V1.562,R562,X6,3,Healthy area,0,3
+X15.V1.304,R304,X15,1,Seizure,1,1
+X2.V1.515,R515,X2,2,Tumor region,0,3
+X22.V1.153,R153,X22,2,Tumor region,0,2
+X17.V1.116,R116,X17,1,Seizure,1,1
+X23.V1.631,R631,X23,4,Eyes closed,0,4
+X23.V1.743,R743,X23,2,Tumor region,0,2
+X5.V1.962,R962,X5,3,Healthy area,0,3
+X9.V1.333,R333,X9,2,Tumor region,0,2
+X16.V1.123,R123,X16,2,Tumor region,0,3
+X11.V1.60,R60,X11,5,Eyes open,0,5
+X21.V1.554,R554,X21,1,Seizure,1,2
+X15.V1.302,R302,X15,3,Healthy area,0,3
+X11.V1.734,R734,X11,1,Seizure,1,1
+X11.V1.515,R515,X11,2,Tumor region,0,3
+X5.V1.60,R60,X5,5,Eyes open,0,5
+X6.V1.65,R65,X6,5,Eyes open,0,5
+X19.V1.15,R15,X19,5,Eyes open,0,3
+X2.V1.634,R634,X2,1,Seizure,1,1
+X12.V1.515,R515,X12,2,Tumor region,0,2
+X11.V1.643,R643,X11,2,Tumor region,0,2
+X18.V1.702,R702,X18,3,Healthy area,0,3
+X17.V1.634,R634,X17,1,Seizure,1,3
+X22.V1.664,R664,X22,1,Seizure,1,1
+X6.V12,MISS_V12,X6,3,Healthy area,0,3
+X11.V1.91,R91,X11,5,Eyes open,0,5
+X7.V1.953,R953,X7,2,Tumor region,0,3
+X3.V1.25,R25,X3,5,Eyes open,0,5
+X23.V1.23,R23,X23,5,Eyes open,0,5
+X10.V1.734,R734,X10,1,Seizure,1,1
+X1.V1.421,R421,X1,4,Eyes closed,0,4
+X3.V1.251,R251,X3,4,Eyes closed,0,4
+X8.V1.25,R25,X8,5,Eyes open,0,5
+X21.V1.712,R712,X21,3,Healthy area,0,3
+X23.V1.571,R571,X23,4,Eyes closed,0,4
+X10.V1.917,R917,X10,1,Seizure,1,1
+X9.V1.271,R271,X9,4,Eyes closed,0,5
+X9.V1.284,R284,X9,1,Seizure,1,2
+X19.V1.592,R592,X19,3,Healthy area,0,3
+X18.V1.554,R554,X18,1,Seizure,1,1
+X14.V1.643,R643,X14,2,Tumor region,0,3
+X8.V1.321,R321,X8,4,Eyes closed,0,5
+X5.V1.712,R712,X5,3,Healthy area,0,5
+X7.V1.554,R554,X7,1,Seizure,1,1
+X14.V1.15,R15,X14,5,Eyes open,0,5
+X21.V1.274,R274,X21,1,Seizure,1,1
+X6.V1.515,R515,X6,2,Tumor region,0,2
+X11.V1.331,R331,X11,4,Eyes closed,0,4
+X3.V1.22,R22,X3,5,Eyes open,0,5
+X10.V1.571,R571,X10,4,Eyes closed,0,3
+X20.V1.762,R762,X20,3,Healthy area,0,3
+X4.V1.22,R22,X4,5,Eyes open,0,5
+X19.V1.702,R702,X19,3,Healthy area,0,2
+X10.V1.861,R861,X10,4,Eyes closed,0,4
+X21.V1.153,R153,X21,2,Tumor region,0,2
+X3.V1.733,R733,X3,2,Tumor region,0,2
+X4.V1.554,R554,X4,1,Seizure,1,1
+X14.V1.58,R58,X14,5,Eyes open,0,4
+X6.V1.743,R743,X6,2,Tumor region,0,2
+X9.V1.116,R116,X9,1,Seizure,1,1
+X1.V12,MISS_V12,X1,3,Healthy area,0,3
+X22.V1.60,R60,X22,5,Eyes open,0,5
+X19.V1.60,R60,X19,5,Eyes open,0,5
+X16.V1.302,R302,X16,3,Healthy area,0,2
+X10.V1.56,R56,X10,5,Eyes open,0,5
+X8.V1.116,R116,X8,1,Seizure,1,1
+X14.V12,MISS_V12,X14,3,Healthy area,0,3
+X3.V1.924,R924,X3,1,Seizure,1,1
+X18.V1.973,R973,X18,2,Tumor region,0,2
+X9.V1.93,R93,X9,5,Eyes open,0,4
+X12.V1.111,R111,X12,4,Eyes closed,0,4
+X14.V1.762,R762,X14,3,Healthy area,0,3
+X9.V1.902,R902,X9,3,Healthy area,0,3
+X2.V1.2,R2,X2,5,Eyes open,0,4
+X14.V1.541,R541,X14,4,Eyes closed,0,5
+X2.V1.351,R351,X2,4,Eyes closed,0,4
+X3.V1.582,R582,X3,3,Healthy area,0,3
+X6.V1.910,R910,X6,4,Eyes closed,0,4
+X3.V1.333,R333,X3,2,Tumor region,0,2
+X10.V1.65,R65,X10,5,Eyes open,0,5
+X19.V1.861,R861,X19,4,Eyes closed,0,4
+X12.V1.25,R25,X12,5,Eyes open,0,3
+X9.V1.541,R541,X9,4,Eyes closed,0,5
+X4.V1.304,R304,X4,1,Seizure,1,1
+X5.V1.58,R58,X5,5,Eyes open,0,2
+X2.V1.304,R304,X2,1,Seizure,1,1
+X10.V1.912,R912,X10,3,Healthy area,0,3
+X17.V1.712,R712,X17,3,Healthy area,0,3
+X4.V1.951,R951,X4,4,Eyes closed,0,3
+X23.V1.123,R123,X23,2,Tumor region,0,3
+X6.V1.415,R415,X6,2,Tumor region,0,2
+X3.V1.952,R952,X3,3,Healthy area,0,3
+X15.V1.331,R331,X15,4,Eyes closed,0,4
+X8.V1.815,R815,X8,2,Tumor region,0,2
+X4.V1.733,R733,X4,2,Tumor region,0,5
+X8.V1.123,R123,X8,2,Tumor region,0,3
+X15.V1.23,R23,X15,5,Eyes open,0,5
+X14.V1.354,R354,X14,1,Seizure,1,1
+X6.V1.482,R482,X6,3,Healthy area,0,3
+X6.V1.15,R15,X6,5,Eyes open,0,5
+X11.V1.102,R102,X11,3,Healthy area,0,3
+X12.V1.35,R35,X12,5,Eyes open,0,2
+X22.V1.734,R734,X22,1,Seizure,1,1
+X4.V1.962,R962,X4,3,Healthy area,0,3
+X9.V1.562,R562,X9,3,Healthy area,0,3
+X5.V1.383,R383,X5,2,Tumor region,0,3
+X12.V1.232,R232,X12,3,Healthy area,0,2
+X6.V1.483,R483,X6,2,Tumor region,0,2
+X22.V1.12,R12,X22,5,Eyes open,0,3
+X20.V1.7,R7,X20,5,Eyes open,0,5
+X22.V1.422,R422,X22,3,Healthy area,0,3
+X2.V1.22,R22,X2,5,Eyes open,0,5
+X1.V1.35,R35,X1,5,Eyes open,0,4
+X3.V1.321,R321,X3,4,Eyes closed,0,4
+X22.V1.302,R302,X22,3,Healthy area,0,3
+X19.V1.973,R973,X19,2,Tumor region,0,3
+X5.V1.351,R351,X5,4,Eyes closed,0,5
+X4.V1.25,R25,X4,5,Eyes open,0,5
+X21.V1.403,R403,X21,2,Tumor region,0,3
+X8.V1.143,R143,X8,2,Tumor region,0,2
+X8.V1.712,R712,X8,3,Healthy area,0,5
+X9.V1.815,R815,X9,2,Tumor region,0,3
+X15.V1.293,R293,X15,2,Tumor region,0,2
+X15.V1.712,R712,X15,3,Healthy area,0,2
+X10.V1.15,R15,X10,5,Eyes open,0,5
+X17.V1.482,R482,X17,3,Healthy area,0,2
+X19.V1.762,R762,X19,3,Healthy area,0,3
+X1.V1.2,R2,X1,5,Eyes open,0,5
+X5.V1.951,R951,X5,4,Eyes closed,0,4
+X7.V1.22,R22,X7,5,Eyes open,0,5
+X18.V1.321,R321,X18,4,Eyes closed,0,4
+X8.V1.913,R913,X8,3,Healthy area,0,3
+X4.V1.861,R861,X4,4,Eyes closed,0,4
+X14.V1.713,R713,X14,3,Healthy area,0,3
+X12.V1.153,R153,X12,2,Tumor region,0,5
+X19.V1.372,R372,X19,3,Healthy area,0,3
+X16.V1.56,R56,X16,5,Eyes open,0,4
+X2.V12,MISS_V12,X2,3,Healthy area,0,3
+X19.V1.834,R834,X19,1,Seizure,1,2
+X2.V1.393,R393,X2,2,Tumor region,0,3
+X1.V1.511,R511,X1,4,Eyes closed,0,5
+X6.V1.271,R271,X6,4,Eyes closed,0,4
+X14.V1.274,R274,X14,1,Seizure,1,1
+X14.V1.372,R372,X14,3,Healthy area,0,3
+X23.V1.902,R902,X23,3,Healthy area,0,4
+X5.V1.50,R50,X5,5,Eyes open,0,5
+X15.V1.321,R321,X15,4,Eyes closed,0,5
+X16.V1.372,R372,X16,3,Healthy area,0,3
+X7.V1.55,R55,X7,5,Eyes open,0,5
+X9.V1.12,R12,X9,5,Eyes open,0,3
+X1.V1.764,R764,X1,1,Seizure,1,1
+X10.V1.815,R815,X10,2,Tumor region,0,2
+X5.V1.592,R592,X5,3,Healthy area,0,2
+X10.V1.12,R12,X10,5,Eyes open,0,5
+X8.V1.861,R861,X8,4,Eyes closed,0,4
+X12.V1.712,R712,X12,3,Healthy area,0,3
+X19.V1.952,R952,X19,3,Healthy area,0,3
+X6.V1.302,R302,X6,3,Healthy area,0,2
+X7.V1.271,R271,X7,4,Eyes closed,0,2
+X11.V1.15,R15,X11,5,Eyes open,0,4
+X5.V1.634,R634,X5,1,Seizure,1,1
+X10.V1.116,R116,X10,1,Seizure,1,1
+X3.V1.912,R912,X3,3,Healthy area,0,2
+X15.V1.12,R12,X15,5,Eyes open,0,5
+X9.V1.22,R22,X9,5,Eyes open,0,4
+X18.V1.50,R50,X18,5,Eyes open,0,5
+X16.V1.62,R62,X16,5,Eyes open,0,5
+X21.V1.733,R733,X21,2,Tumor region,0,3
+X5.V1.193,R193,X5,2,Tumor region,0,3
+X3.V1.302,R302,X3,3,Healthy area,0,2
+X18.V1.23,R23,X18,5,Eyes open,0,5
+X23.V1.702,R702,X23,3,Healthy area,0,3
+X10.V1.854,R854,X10,1,Seizure,1,1
+X18.V1.733,R733,X18,2,Tumor region,0,5
+X5.V1.25,R25,X5,5,Eyes open,0,2
+X5.V1.91,R91,X5,5,Eyes open,0,5
+X15.V1.771,R771,X15,4,Eyes closed,0,5
+X8.V1.333,R333,X8,2,Tumor region,0,3
+X12.V1.564,R564,X12,1,Seizure,1,1
+X2.V1.913,R913,X2,3,Healthy area,0,3
+X19.V1.771,R771,X19,4,Eyes closed,0,4
+X14.V1.251,R251,X14,4,Eyes closed,0,4
+X9.V1.913,R913,X9,3,Healthy area,0,3
+X19.V1.251,R251,X19,4,Eyes closed,0,4
+X4.V1.884,R884,X4,1,Seizure,1,1
+X8.V1.102,R102,X8,3,Healthy area,0,3
+X14.V1.23,R23,X14,5,Eyes open,0,5
+X23.V1.422,R422,X23,3,Healthy area,0,2
+X17.V1.22,R22,X17,5,Eyes open,0,4
+X7.V1.884,R884,X7,1,Seizure,1,1
+X20.V1.511,R511,X20,4,Eyes closed,0,4
+X18.V1.232,R232,X18,3,Healthy area,0,2
+X2.V1.251,R251,X2,4,Eyes closed,0,4
+X17.V1.554,R554,X17,1,Seizure,1,2
+X9.V1.281,R281,X9,4,Eyes closed,0,5
+X3.V1.562,R562,X3,3,Healthy area,0,2
+X1.V1.102,R102,X1,3,Healthy area,0,3
+X3.V1.284,R284,X3,1,Seizure,1,1
+X11.V1.973,R973,X11,2,Tumor region,0,3
+X4.V1.12,R12,X4,5,Eyes open,0,5
+X23.V1.712,R712,X23,3,Healthy area,0,2
+X19.V1.143,R143,X19,2,Tumor region,0,2
+X22.V1.661,R661,X22,4,Eyes closed,0,4
+X2.V1.403,R403,X2,2,Tumor region,0,2
+X19.V1.634,R634,X19,1,Seizure,1,1
+X3.V1.854,R854,X3,1,Seizure,1,1
+X10.V1.86,R86,X10,5,Eyes open,0,5
+X3.V1.232,R232,X3,3,Healthy area,0,5
+X21.V1.453,R453,X21,2,Tumor region,0,5
+X6.V1.351,R351,X6,4,Eyes closed,0,4
+X23.V1.393,R393,X23,2,Tumor region,0,3
+X21.V1.562,R562,X21,3,Healthy area,0,3
+X11.V1.274,R274,X11,1,Seizure,1,1
+X9.V1.764,R764,X9,1,Seizure,1,1
+X11.V1.664,R664,X11,1,Seizure,1,1
+X15.V1.58,R58,X15,5,Eyes open,0,4
+X3.V1.702,R702,X3,3,Healthy area,0,2
+X21.V1.874,R874,X21,1,Seizure,1,1
+X12.V1.815,R815,X12,2,Tumor region,0,2
+X5.V1.7,R7,X5,5,Eyes open,0,5
+X17.V1.302,R302,X17,3,Healthy area,0,2
+X11.V1.415,R415,X11,2,Tumor region,0,2
+X7.V1.58,R58,X7,5,Eyes open,0,3
+X14.V1.35,R35,X14,5,Eyes open,0,4
+X21.V1.854,R854,X21,1,Seizure,1,1
+X9.V1.733,R733,X9,2,Tumor region,0,2
+X5.V1.815,R815,X5,2,Tumor region,0,2
+X3.V1.962,R962,X3,3,Healthy area,0,3
+X23.V1.951,R951,X23,4,Eyes closed,0,4
+X4.V1.453,R453,X4,2,Tumor region,0,2
+X6.V1.102,R102,X6,3,Healthy area,0,2
+X14.V1.952,R952,X14,3,Healthy area,0,4
+X3.V1.771,R771,X3,4,Eyes closed,0,4
+X21.V1.582,R582,X21,3,Healthy area,0,3
+X18.V1.93,R93,X18,5,Eyes open,0,5
+X21.V1.62,R62,X21,5,Eyes open,0,5
+X19.V1.333,R333,X19,2,Tumor region,0,3
+X11.V1.116,R116,X11,1,Seizure,1,1
+X5.V1.713,R713,X5,3,Healthy area,0,2
+X22.V1.2,R2,X22,5,Eyes open,0,5
+X19.V1.912,R912,X19,3,Healthy area,0,3
+X4.V1.104,R104,X4,1,Seizure,1,1
+X14.V1.393,R393,X14,2,Tumor region,0,2
+X11.V1.93,R93,X11,5,Eyes open,0,5
+X19.V1.713,R713,X19,3,Healthy area,0,3
+X15.V1.952,R952,X15,3,Healthy area,0,3
+X6.V1.304,R304,X6,1,Seizure,1,1
+X9.V1.762,R762,X9,3,Healthy area,0,3
+X11.V1.55,R55,X11,5,Eyes open,0,5
+X1.V1.403,R403,X1,2,Tumor region,0,3
+X15.V1.274,R274,X15,1,Seizure,1,1
+X4.V1.634,R634,X4,1,Seizure,1,1
+X4.V1.151,R151,X4,4,Eyes closed,0,5
+X14.V1.963,R963,X14,2,Tumor region,0,2
+X16.V1.710,R710,X16,4,Eyes closed,0,5
+X5.V1.884,R884,X5,1,Seizure,1,1
+X1.V1.44,R44,X1,5,Eyes open,0,5
+X18.V1.861,R861,X18,4,Eyes closed,0,4
+X19.V1.712,R712,X19,3,Healthy area,0,2
+X19.V1.453,R453,X19,2,Tumor region,0,3
+X2.V1.661,R661,X2,4,Eyes closed,0,4
+X23.V1.952,R952,X23,3,Healthy area,0,3
+X21.V1.293,R293,X21,2,Tumor region,0,2
+X20.V1.712,R712,X20,3,Healthy area,0,3
+X2.V1.962,R962,X2,3,Healthy area,0,3
+X4.V1.91,R91,X4,5,Eyes open,0,2
+X21.V1.271,R271,X21,4,Eyes closed,0,5
+X16.V1.582,R582,X16,3,Healthy area,0,3
+X17.V1.293,R293,X17,2,Tumor region,0,2
+X6.V1.62,R62,X6,5,Eyes open,0,3
+X13.V1.304,R304,X13,1,Seizure,1,1
+X23.V1.924,R924,X23,1,Seizure,1,1
+X19.V1.193,R193,X19,2,Tumor region,0,3
+X4.V1.65,R65,X4,5,Eyes open,0,4
+X20.V1.284,R284,X20,1,Seizure,1,1
+X1.V1.55,R55,X1,5,Eyes open,0,5
+X19.V1.564,R564,X19,1,Seizure,1,1
+X19.V1.151,R151,X19,4,Eyes closed,0,4
+X16.V1.111,R111,X16,4,Eyes closed,0,5
+X18.V1.874,R874,X18,1,Seizure,1,1
+X10.V1.554,R554,X10,1,Seizure,1,2
+X15.V1.953,R953,X15,2,Tumor region,0,2
+X14.V1.874,R874,X14,1,Seizure,1,1
+X9.V1.834,R834,X9,1,Seizure,1,1
+X5.V1.952,R952,X5,3,Healthy area,0,3
+X6.V1.861,R861,X6,4,Eyes closed,0,4
+X4.V1.771,R771,X4,4,Eyes closed,0,4
+X17.V1.702,R702,X17,3,Healthy area,0,3
+X3.V1.50,R50,X3,5,Eyes open,0,5
+X20.V1.354,R354,X20,1,Seizure,1,1
+X7.V1.415,R415,X7,2,Tumor region,0,3
+X20.V1.664,R664,X20,1,Seizure,1,1
+X1.V1.65,R65,X1,5,Eyes open,0,5
+X2.V1.62,R62,X2,5,Eyes open,0,5
+X9.V1.564,R564,X9,1,Seizure,1,1
+X7.V1.764,R764,X7,1,Seizure,1,1
+X3.V1.35,R35,X3,5,Eyes open,0,5
+X18.V1.511,R511,X18,4,Eyes closed,0,5
+X8.V1.963,R963,X8,2,Tumor region,0,2
+X2.V1.764,R764,X2,1,Seizure,1,1
+X11.V1.58,R58,X11,5,Eyes open,0,2
+X11.V1.834,R834,X11,1,Seizure,1,2
+X5.V1.153,R153,X5,2,Tumor region,0,5
+X12.V1.902,R902,X12,3,Healthy area,0,1
+X23.V1.733,R733,X23,2,Tumor region,0,2
+X4.V1.483,R483,X4,2,Tumor region,0,2
+X3.V1.571,R571,X3,4,Eyes closed,0,4
+X20.V1.861,R861,X20,4,Eyes closed,0,4
+X9.V1.611,R611,X9,4,Eyes closed,0,4
+X4.V1.611,R611,X4,4,Eyes closed,0,4
+X4.V1.44,R44,X4,5,Eyes open,0,5
+X22.V1.7,R7,X22,5,Eyes open,0,5
+X18.V1.815,R815,X18,2,Tumor region,0,2
+X6.V1.274,R274,X6,1,Seizure,1,1
+X4.V1.664,R664,X4,1,Seizure,1,1
+X20.V1.23,R23,X20,5,Eyes open,0,5
+X11.V1.562,R562,X11,3,Healthy area,0,3
+X20.V1.393,R393,X20,2,Tumor region,0,2
+X15.V1.153,R153,X15,2,Tumor region,0,2
+X20.V1.65,R65,X20,5,Eyes open,0,5
+X20.V1.953,R953,X20,2,Tumor region,0,3
+X1.V1.917,R917,X1,1,Seizure,1,1
+X20.V1.764,R764,X20,1,Seizure,1,1
+X4.V1.102,R102,X4,3,Healthy area,0,2
+X1.V1.60,R60,X1,5,Eyes open,0,5
+X8.V1.702,R702,X8,3,Healthy area,0,2
+X15.V1.483,R483,X15,2,Tumor region,0,3
+X14.V1.217,R217,X14,1,Seizure,1,1
+X7.V1.743,R743,X7,2,Tumor region,0,3
+X18.V1.854,R854,X18,1,Seizure,1,1
+X3.V1.643,R643,X3,2,Tumor region,0,2
+X12.V1.453,R453,X12,2,Tumor region,0,2
+X15.V1.15,R15,X15,5,Eyes open,0,5
+X13.V1.424,R424,X13,1,Seizure,1,1
+X6.V1.403,R403,X6,2,Tumor region,0,2
+X18.V1.281,R281,X18,4,Eyes closed,0,5
+X20.V1.22,R22,X20,5,Eyes open,0,5
+X10.V1.764,R764,X10,1,Seizure,1,2
+X7.V1.15,R15,X7,5,Eyes open,0,5
+X12.V1.2,R2,X12,5,Eyes open,0,5
+X18.V1.664,R664,X18,1,Seizure,1,1
+X15.V1.193,R193,X15,2,Tumor region,0,3
+X9.V1.25,R25,X9,5,Eyes open,0,5
+X17.V1.111,R111,X17,4,Eyes closed,0,5
+X22.V1.111,R111,X22,4,Eyes closed,0,4
+X8.V1.953,R953,X8,2,Tumor region,0,2
+X11.V1.963,R963,X11,2,Tumor region,0,2
+X15.V1.743,R743,X15,2,Tumor region,0,2
+X22.V1.643,R643,X22,2,Tumor region,0,5
+X11.V1.403,R403,X11,2,Tumor region,0,3
+X8.V1.354,R354,X8,1,Seizure,1,1
+X12.V1.511,R511,X12,4,Eyes closed,0,4
+X1.V1.91,R91,X1,5,Eyes open,0,4
+X17.V1.912,R912,X17,3,Healthy area,0,3
+X7.V1.834,R834,X7,1,Seizure,1,2
+X22.V1.232,R232,X22,3,Healthy area,0,5
+X9.V1.403,R403,X9,2,Tumor region,0,3
+X18.V1.917,R917,X18,1,Seizure,1,1
+X13.V1.422,R422,X13,3,Healthy area,0,2
+X9.V1.60,R60,X9,5,Eyes open,0,5
+X2.V1.924,R924,X2,1,Seizure,1,1
+X19.V1.902,R902,X19,3,Healthy area,0,4
+X22.V1.252,R252,X22,3,Healthy area,0,3
+X8.V1.251,R251,X8,4,Eyes closed,0,4
+X19.V1.963,R963,X19,2,Tumor region,0,2
+X12.V1.582,R582,X12,3,Healthy area,0,3
+X16.V1.564,R564,X16,1,Seizure,1,1
+X7.V1.762,R762,X7,3,Healthy area,0,3
+X22.V1.86,R86,X22,5,Eyes open,0,5
+X19.V1.25,R25,X19,5,Eyes open,0,5
+X7.V1.912,R912,X7,3,Healthy area,0,3
+X8.V1.910,R910,X8,4,Eyes closed,0,4
+X19.V1.554,R554,X19,1,Seizure,1,1
+X11.V1.232,R232,X11,3,Healthy area,0,3
+X22.V1.962,R962,X22,3,Healthy area,0,3
+X21.V1.631,R631,X21,4,Eyes closed,0,4
+X13.V1.515,R515,X13,2,Tumor region,0,3
+X7.V1.511,R511,X7,4,Eyes closed,0,5
+X5.V1.56,R56,X5,5,Eyes open,0,5
+X23.V1.302,R302,X23,3,Healthy area,0,2
+X1.V1.924,R924,X1,1,Seizure,1,1
+X7.V1.383,R383,X7,2,Tumor region,0,3
+X7.V1.35,R35,X7,5,Eyes open,0,4
+X2.V1.60,R60,X2,5,Eyes open,0,5
+X5.V1.331,R331,X5,4,Eyes closed,0,5
+X13.V1.22,R22,X13,5,Eyes open,0,4
+X7.V1.2,R2,X7,5,Eyes open,0,5
+X1.V1.963,R963,X1,2,Tumor region,0,3
+X12.V1.93,R93,X12,5,Eyes open,0,4
+X3.V1.123,R123,X3,2,Tumor region,0,3
+X1.V1.251,R251,X1,4,Eyes closed,0,4
+X17.V1.902,R902,X17,3,Healthy area,0,4
+X16.V1.293,R293,X16,2,Tumor region,0,3
+X23.V1.15,R15,X23,5,Eyes open,0,5
+X20.V1.251,R251,X20,4,Eyes closed,0,4
+X2.V1.861,R861,X2,4,Eyes closed,0,4
+X16.V1.554,R554,X16,1,Seizure,1,1
+X22.V1.631,R631,X22,4,Eyes closed,0,4
+X5.V1.631,R631,X5,4,Eyes closed,0,4
+X12.V1.482,R482,X12,3,Healthy area,0,3
+X18.V1.251,R251,X18,4,Eyes closed,0,5
+X14.V1.771,R771,X14,4,Eyes closed,0,4
+X20.V1.252,R252,X20,3,Healthy area,0,3
+X13.V1.453,R453,X13,2,Tumor region,0,2
+X17.V1.383,R383,X17,2,Tumor region,0,3
+X4.V1.953,R953,X4,2,Tumor region,0,2
+X8.V1.91,R91,X8,5,Eyes open,0,5
+X14.V1.415,R415,X14,2,Tumor region,0,3
+X17.V1.854,R854,X17,1,Seizure,1,1
+X13.V1.541,R541,X13,4,Eyes closed,0,4
+X12.V1.743,R743,X12,2,Tumor region,0,2
+X3.V1.661,R661,X3,4,Eyes closed,0,4
+X15.V1.372,R372,X15,3,Healthy area,0,3
+X4.V1.764,R764,X4,1,Seizure,1,1
+X7.V1.771,R771,X7,4,Eyes closed,0,4
+X6.V1.951,R951,X6,4,Eyes closed,0,4
+X5.V1.65,R65,X5,5,Eyes open,0,3
+X22.V1.562,R562,X22,3,Healthy area,0,3
+X11.V1.351,R351,X11,4,Eyes closed,0,5
+X3.V1.143,R143,X3,2,Tumor region,0,2
+X15.V1.541,R541,X15,4,Eyes closed,0,5
+X18.V1.564,R564,X18,1,Seizure,1,1
+X2.V1.582,R582,X2,3,Healthy area,0,3
+X11.V1.634,R634,X11,1,Seizure,1,1
+X5.V1.762,R762,X5,3,Healthy area,0,3
+X13.V1.333,R333,X13,2,Tumor region,0,3
+X9.V1.251,R251,X9,4,Eyes closed,0,4
+X12.V1.252,R252,X12,3,Healthy area,0,2
+X21.V1.56,R56,X21,5,Eyes open,0,5
+X15.V1.217,R217,X15,1,Seizure,1,1
+X10.V1.962,R962,X10,3,Healthy area,0,3
+X3.V1.383,R383,X3,2,Tumor region,0,3
+X7.V1.274,R274,X7,1,Seizure,1,1
+X18.V1.12,R12,X18,5,Eyes open,0,3
+X15.V1.383,R383,X15,2,Tumor region,0,2
+X8.V1.302,R302,X8,3,Healthy area,0,2
+X11.V1.511,R511,X11,4,Eyes closed,0,4
+X11.V1.631,R631,X11,4,Eyes closed,0,4
+X22.V1.284,R284,X22,1,Seizure,1,1
+X13.V1.861,R861,X13,4,Eyes closed,0,4
+X8.V1.571,R571,X8,4,Eyes closed,0,4
+X21.V1.913,R913,X21,3,Healthy area,0,3
+X13.V1.35,R35,X13,5,Eyes open,0,5
+X10.V1.333,R333,X10,2,Tumor region,0,2
+X19.V1.274,R274,X19,1,Seizure,1,1
+X12.V1.834,R834,X12,1,Seizure,1,1
+X20.V1.562,R562,X20,3,Healthy area,0,3
+X8.V1.44,R44,X8,5,Eyes open,0,5
+X11.V1.712,R712,X11,3,Healthy area,0,2
+X12.V1.424,R424,X12,1,Seizure,1,1
+X18.V1.302,R302,X18,3,Healthy area,0,2
+X22.V1.917,R917,X22,1,Seizure,1,1
+X6.V1.912,R912,X6,3,Healthy area,0,3
+X16.V1.13,R13,X16,5,Eyes open,0,2
+X11.V1.50,R50,X11,5,Eyes open,0,5
+X18.V1.643,R643,X18,2,Tumor region,0,5
+X1.V1.422,R422,X1,3,Healthy area,0,5
+X10.V1.284,R284,X10,1,Seizure,1,1
+X19.V1.44,R44,X19,5,Eyes open,0,5
+X11.V1.424,R424,X11,1,Seizure,1,1
+X5.V1.424,R424,X5,1,Seizure,1,2
+X14.V1.951,R951,X14,4,Eyes closed,0,4
+X23.V1.151,R151,X23,4,Eyes closed,0,4
+X13.V1.274,R274,X13,1,Seizure,1,1
+X21.V1.422,R422,X21,3,Healthy area,0,2
+X20.V1.415,R415,X20,2,Tumor region,0,2
+X10.V1.91,R91,X10,5,Eyes open,0,5
+X9.V1.631,R631,X9,4,Eyes closed,0,4
+X19.V1.284,R284,X19,1,Seizure,1,1
+X9.V1.153,R153,X9,2,Tumor region,0,2
+X12.V1.634,R634,X12,1,Seizure,1,4
+X21.V1.91,R91,X21,5,Eyes open,0,5
+X10.V1.383,R383,X10,2,Tumor region,0,3
+X8.V12,MISS_V12,X8,3,Healthy area,0,2
+X19.V1.515,R515,X19,2,Tumor region,0,2
+X11.V1.62,R62,X11,5,Eyes open,0,5
+X7.V1.592,R592,X7,3,Healthy area,0,2
+X17.V1.2,R2,X17,5,Eyes open,0,5
+X1.V1.634,R634,X1,1,Seizure,1,1
+X6.V1.854,R854,X6,1,Seizure,1,1
+X9.V1.193,R193,X9,2,Tumor region,0,2
+X5.V1.271,R271,X5,4,Eyes closed,0,4
+X1.V1.15,R15,X1,5,Eyes open,0,5
+X19.V1.102,R102,X19,3,Healthy area,0,2
+X19.V1.302,R302,X19,3,Healthy area,0,2
+X2.V1.952,R952,X2,3,Healthy area,0,4
+X16.V1.22,R22,X16,5,Eyes open,0,5
+X15.V1.252,R252,X15,3,Healthy area,0,3
+X12.V1.58,R58,X12,5,Eyes open,0,5
+X19.V1.953,R953,X19,2,Tumor region,0,2
+X15.V1.554,R554,X15,1,Seizure,1,2
+X8.V1.734,R734,X8,1,Seizure,1,1
+X16.V1.661,R661,X16,4,Eyes closed,0,4
+X4.V1.952,R952,X4,3,Healthy area,0,3
+X16.V1.65,R65,X16,5,Eyes open,0,5
+X13.V1.58,R58,X13,5,Eyes open,0,5
+X5.V1.913,R913,X5,3,Healthy area,0,3
+X20.V1.733,R733,X20,2,Tumor region,0,2
+X14.V1.422,R422,X14,3,Healthy area,0,2
+X14.V1.562,R562,X14,3,Healthy area,0,3
+X11.V1.483,R483,X11,2,Tumor region,0,3
+X13.V1.815,R815,X13,2,Tumor region,0,3
+X2.V1.424,R424,X2,1,Seizure,1,1
+X21.V1.23,R23,X21,5,Eyes open,0,5
+X23.V1.293,R293,X23,2,Tumor region,0,2
+X7.V1.56,R56,X7,5,Eyes open,0,4
+X20.V1.351,R351,X20,4,Eyes closed,0,4
+X6.V1.713,R713,X6,3,Healthy area,0,3
+X12.V1.284,R284,X12,1,Seizure,1,1
+X23.V1.252,R252,X23,3,Healthy area,0,2
+X7.V1.482,R482,X7,3,Healthy area,0,3
+X5.V1.15,R15,X5,5,Eyes open,0,5
+X2.V1.554,R554,X2,1,Seizure,1,1
+X22.V1.15,R15,X22,5,Eyes open,0,5
+X8.V1.372,R372,X8,3,Healthy area,0,3
+X7.V1.293,R293,X7,2,Tumor region,0,2
+X23.V1.764,R764,X23,1,Seizure,1,1
+X10.V1.304,R304,X10,1,Seizure,1,1
+X23.V1.56,R56,X23,5,Eyes open,0,5
+X9.V1.515,R515,X9,2,Tumor region,0,2
+X18.V1.403,R403,X18,2,Tumor region,0,2
+X6.V1.554,R554,X6,1,Seizure,1,1
+X19.V1.35,R35,X19,5,Eyes open,0,5
+X13.V1.91,R91,X13,5,Eyes open,0,5
+X7.V1.483,R483,X7,2,Tumor region,0,2
+X17.V1.25,R25,X17,5,Eyes open,0,5
+X7.V1.333,R333,X7,2,Tumor region,0,2
+X7.V1.611,R611,X7,4,Eyes closed,0,4
+X19.V1.217,R217,X19,1,Seizure,1,1
+X15.V1.962,R962,X15,3,Healthy area,0,3
+X5.V1.515,R515,X5,2,Tumor region,0,3
+X12.V1.274,R274,X12,1,Seizure,1,1
+X19.V1.415,R415,X19,2,Tumor region,0,3
+X4.V1.123,R123,X4,2,Tumor region,0,2
+X15.V1.60,R60,X15,5,Eyes open,0,5
+X14.V1.910,R910,X14,4,Eyes closed,0,4
+X15.V1.634,R634,X15,1,Seizure,1,1
+X10.V1.302,R302,X10,3,Healthy area,0,2
+X2.V1.333,R333,X2,2,Tumor region,0,2
+X8.V1.35,R35,X8,5,Eyes open,0,5
+X19.V1.743,R743,X19,2,Tumor region,0,2
+X14.V1.12,R12,X14,5,Eyes open,0,5
+X20.V1.611,R611,X20,4,Eyes closed,0,4
+X8.V1.217,R217,X8,1,Seizure,1,1
+X5.V1.917,R917,X5,1,Seizure,1,1
+X10.V1.515,R515,X10,2,Tumor region,0,2
+X10.V1.321,R321,X10,4,Eyes closed,0,5
+X7.V1.702,R702,X7,3,Healthy area,0,3
+X18.V1.541,R541,X18,4,Eyes closed,0,5
+X22.V1.35,R35,X22,5,Eyes open,0,5
+X7.V1.111,R111,X7,4,Eyes closed,0,4
+X19.V1.62,R62,X19,5,Eyes open,0,5
+X23.V1.953,R953,X23,2,Tumor region,0,2
+X22.V1.713,R713,X22,3,Healthy area,0,2
+X11.V1.422,R422,X11,3,Healthy area,0,3
+X11.V1.854,R854,X11,1,Seizure,1,1
+X21.V1.912,R912,X21,3,Healthy area,0,2
+X21.V1.702,R702,X21,3,Healthy area,0,3
+X10.V1.874,R874,X10,1,Seizure,1,1
+X9.V1.393,R393,X9,2,Tumor region,0,5
+X13.V1.13,R13,X13,5,Eyes open,0,5
+X20.V1.102,R102,X20,3,Healthy area,0,3
+X15.V1.912,R912,X15,3,Healthy area,0,3
+X22.V1.25,R25,X22,5,Eyes open,0,5
+X1.V1.874,R874,X1,1,Seizure,1,1
+X11.V1.35,R35,X11,5,Eyes open,0,5
+X1.V1.232,R232,X1,3,Healthy area,0,2
+X17.V1.93,R93,X17,5,Eyes open,0,5
+X20.V1.302,R302,X20,3,Healthy area,0,2
+X11.V1.917,R917,X11,1,Seizure,1,1
+X21.V1.333,R333,X21,2,Tumor region,0,2
+X3.V1.902,R902,X3,3,Healthy area,0,3
+X5.V1.912,R912,X5,3,Healthy area,0,3
+X3.V1.874,R874,X3,1,Seizure,1,1
+X4.V1.702,R702,X4,3,Healthy area,0,3
+X23.V1.562,R562,X23,3,Healthy area,0,3
+X2.V1.252,R252,X2,3,Healthy area,0,3
+X20.V1.331,R331,X20,4,Eyes closed,0,4
+X3.V1.58,R58,X3,5,Eyes open,0,5
+X23.V1.515,R515,X23,2,Tumor region,0,2
+X17.V1.151,R151,X17,4,Eyes closed,0,5
+X20.V1.713,R713,X20,3,Healthy area,0,3
+X23.V1.232,R232,X23,3,Healthy area,0,2
+X6.V1.143,R143,X6,2,Tumor region,0,3
+X23.V1.592,R592,X23,3,Healthy area,0,3
+X1.V1.951,R951,X1,4,Eyes closed,0,4
+X14.V1.884,R884,X14,1,Seizure,1,1
+X15.V1.354,R354,X15,1,Seizure,1,1
+X13.V1.953,R953,X13,2,Tumor region,0,3
+X23.V1.351,R351,X23,4,Eyes closed,0,5
+X15.V1.582,R582,X15,3,Healthy area,0,3
+X11.V1.874,R874,X11,1,Seizure,1,1
+X14.V1.302,R302,X14,3,Healthy area,0,3
+X17.V1.661,R661,X17,4,Eyes closed,0,1
+X17.V1.917,R917,X17,1,Seizure,1,1
+X19.V1.511,R511,X19,4,Eyes closed,0,4
+X10.V1.733,R733,X10,2,Tumor region,0,2
+X13.V1.281,R281,X13,4,Eyes closed,0,4
+X15.V1.56,R56,X15,5,Eyes open,0,4
+X16.V1.35,R35,X16,5,Eyes open,0,4
+X22.V1.23,R23,X22,5,Eyes open,0,5
+X12.V1.762,R762,X12,3,Healthy area,0,3
+X6.V1.710,R710,X6,4,Eyes closed,0,4
+X20.V1.515,R515,X20,2,Tumor region,0,2
+X11.V1.104,R104,X11,1,Seizure,1,1
+X23.V1.963,R963,X23,2,Tumor region,0,2
+X6.V1.733,R733,X6,2,Tumor region,0,5
+X9.V1.372,R372,X9,3,Healthy area,0,3
+X17.V1.351,R351,X17,4,Eyes closed,0,4
+X18.V1.143,R143,X18,2,Tumor region,0,2
+X21.V1.93,R93,X21,5,Eyes open,0,5
+X23.V1.834,R834,X23,1,Seizure,1,2
+X2.V1.571,R571,X2,4,Eyes closed,0,4
+X14.V1.764,R764,X14,1,Seizure,1,1
+X15.V1.251,R251,X15,4,Eyes closed,0,4
+X6.V1.962,R962,X6,3,Healthy area,0,3
+X2.V1.713,R713,X2,3,Healthy area,0,2
+X23.V1.116,R116,X23,1,Seizure,1,1
+X23.V1.50,R50,X23,5,Eyes open,0,5
+X11.V1.354,R354,X11,1,Seizure,1,1
+X19.V1.664,R664,X19,1,Seizure,1,1
+X16.V1.764,R764,X16,1,Seizure,1,1
+X6.V1.634,R634,X6,1,Seizure,1,1
+X6.V1.58,R58,X6,5,Eyes open,0,3
+X20.V1.910,R910,X20,4,Eyes closed,0,4
+X22.V1.634,R634,X22,1,Seizure,1,1
+X4.V1.571,R571,X4,4,Eyes closed,0,4
+X20.V1.123,R123,X20,2,Tumor region,0,3
+X23.V1.854,R854,X23,1,Seizure,1,1
+X9.V1.482,R482,X9,3,Healthy area,0,3
+X20.V1.217,R217,X20,1,Seizure,1,1
+X6.V1.424,R424,X6,1,Seizure,1,1
+X9.V1.2,R2,X9,5,Eyes open,0,5
+X11.V1.913,R913,X11,3,Healthy area,0,3
+X5.V1.564,R564,X5,1,Seizure,1,1
+X11.V1.111,R111,X11,4,Eyes closed,0,5
+X17.V1.963,R963,X17,2,Tumor region,0,4
+X11.V1.304,R304,X11,1,Seizure,1,1
+X22.V1.861,R861,X22,4,Eyes closed,0,4
+X1.V1.661,R661,X1,4,Eyes closed,0,4
+X23.V1.664,R664,X23,1,Seizure,1,1
+X5.V1.22,R22,X5,5,Eyes open,0,3
+X8.V1.12,R12,X8,5,Eyes open,0,5
+X20.V1.50,R50,X20,5,Eyes open,0,5
+X4.V1.351,R351,X4,4,Eyes closed,0,4
+X4.V1.661,R661,X4,4,Eyes closed,0,4
+X5.V1.764,R764,X5,1,Seizure,1,1
+X9.V1.483,R483,X9,2,Tumor region,0,2
+X5.V1.733,R733,X5,2,Tumor region,0,4
+X1.V1.631,R631,X1,4,Eyes closed,0,4
+X3.V1.15,R15,X3,5,Eyes open,0,5
+X3.V1.834,R834,X3,1,Seizure,1,1
+X12.V1.661,R661,X12,4,Eyes closed,0,4
+X19.V1.661,R661,X19,4,Eyes closed,0,4
+X16.V1.733,R733,X16,2,Tumor region,0,2
+X1.V1.372,R372,X1,3,Healthy area,0,3
+X2.V1.951,R951,X2,4,Eyes closed,0,4
+X9.V1.734,R734,X9,1,Seizure,1,1
+X15.V1.664,R664,X15,1,Seizure,1,1
+X2.V1.734,R734,X2,1,Seizure,1,4
+X9.V1.62,R62,X9,5,Eyes open,0,5
+X3.V1.93,R93,X3,5,Eyes open,0,4
+X3.V1.951,R951,X3,4,Eyes closed,0,4
+X7.V1.854,R854,X7,1,Seizure,1,1
+X6.V1.91,R91,X6,5,Eyes open,0,5
+X21.V1.55,R55,X21,5,Eyes open,0,5
+X8.V1.293,R293,X8,2,Tumor region,0,3
+X11.V1.372,R372,X11,3,Healthy area,0,3
+X10.V1.884,R884,X10,1,Seizure,1,2
+X20.V1.44,R44,X20,5,Eyes open,0,5
+X5.V1.415,R415,X5,2,Tumor region,0,3
+X22.V1.44,R44,X22,5,Eyes open,0,5
+X18.V1.333,R333,X18,2,Tumor region,0,2
+X3.V1.65,R65,X3,5,Eyes open,0,5
+X23.V1.611,R611,X23,4,Eyes closed,0,4
+X3.V1.23,R23,X3,5,Eyes open,0,5
+X23.V1.274,R274,X23,1,Seizure,1,1
+X7.V1.571,R571,X7,4,Eyes closed,0,4
+X20.V1.771,R771,X20,4,Eyes closed,0,5
+X3.V1.917,R917,X3,1,Seizure,1,1
+X21.V1.102,R102,X21,3,Healthy area,0,3
+X11.V1.23,R23,X11,5,Eyes open,0,5
+X5.V1.354,R354,X5,1,Seizure,1,1
+X20.V1.403,R403,X20,2,Tumor region,0,3
+X10.V1.661,R661,X10,4,Eyes closed,0,4
+X23.V1.403,R403,X23,2,Tumor region,0,2
+X1.V1.834,R834,X1,1,Seizure,1,1
+X5.V1.924,R924,X5,1,Seizure,1,1
+X21.V1.251,R251,X21,4,Eyes closed,0,4
+X14.V1.50,R50,X14,5,Eyes open,0,5
+X4.V1.482,R482,X4,3,Healthy area,0,3
+X1.V1.734,R734,X1,1,Seizure,1,1
+X20.V1.541,R541,X20,4,Eyes closed,0,4
+X1.V1.582,R582,X1,3,Healthy area,0,3
+X14.V1.65,R65,X14,5,Eyes open,0,5
+X17.V1.953,R953,X17,2,Tumor region,0,3
+X20.V1.2,R2,X20,5,Eyes open,0,5
+X1.V1.50,R50,X1,5,Eyes open,0,5
+X5.V1.953,R953,X5,2,Tumor region,0,5
+X6.V1.35,R35,X6,5,Eyes open,0,5
+X9.V1.963,R963,X9,2,Tumor region,0,2
+X23.V1.713,R713,X23,3,Healthy area,0,2
+X5.V1.874,R874,X5,1,Seizure,1,1
+X2.V1.23,R23,X2,5,Eyes open,0,5
+X7.V1.631,R631,X7,4,Eyes closed,0,4
+X5.V1.284,R284,X5,1,Seizure,1,1
+X1.V1.664,R664,X1,1,Seizure,1,1
+X14.V1.153,R153,X14,2,Tumor region,0,5
+X2.V1.153,R153,X2,2,Tumor region,0,5
+X4.V1.7,R7,X4,5,Eyes open,0,5
+X16.V1.354,R354,X16,1,Seizure,1,1
+X23.V1.2,R2,X23,5,Eyes open,0,5
+X14.V1.664,R664,X14,1,Seizure,1,1
+X7.V1.12,R12,X7,5,Eyes open,0,3
+X8.V1.424,R424,X8,1,Seizure,1,1
+X7.V1.564,R564,X7,1,Seizure,1,1
+X4.V1.302,R302,X4,3,Healthy area,0,2
+X13.V1.902,R902,X13,3,Healthy area,0,3
+X21.V1.12,R12,X21,5,Eyes open,0,3
+X17.V1.733,R733,X17,2,Tumor region,0,4
+X14.V1.815,R815,X14,2,Tumor region,0,3
+X1.V1.762,R762,X1,3,Healthy area,0,3
+X12.V1.193,R193,X12,2,Tumor region,0,2
+X14.V1.62,R62,X14,5,Eyes open,0,5
+X11.V1.293,R293,X11,2,Tumor region,0,2
+X22.V1.193,R193,X22,2,Tumor region,0,3
+X8.V1.284,R284,X8,1,Seizure,1,2
+X9.V1.634,R634,X9,1,Seizure,1,1
+X20.V1.62,R62,X20,5,Eyes open,0,5
+X1.V1.123,R123,X1,2,Tumor region,0,2
+X10.V1.453,R453,X10,2,Tumor region,0,5
+X9.V1.50,R50,X9,5,Eyes open,0,5
+X6.V1.123,R123,X6,2,Tumor region,0,2
+X1.V1.7,R7,X1,5,Eyes open,0,5
+X7.V1.962,R962,X7,3,Healthy area,0,3
+X21.V1.764,R764,X21,1,Seizure,1,1
+X17.V1.771,R771,X17,4,Eyes closed,0,4
+X15.V1.571,R571,X15,4,Eyes closed,0,4
+X2.V1.7,R7,X2,5,Eyes open,0,5
+X7.V1.421,R421,X7,4,Eyes closed,0,5
+X4.V1.331,R331,X4,4,Eyes closed,0,5
+X21.V1.143,R143,X21,2,Tumor region,0,2
+X17.V1.611,R611,X17,4,Eyes closed,0,4
+X17.V1.952,R952,X17,3,Healthy area,0,5
+X12.V1.952,R952,X12,3,Healthy area,0,4
+X11.V1.321,R321,X11,4,Eyes closed,0,5
+X21.V1.421,R421,X21,4,Eyes closed,0,4
+X10.V1.393,R393,X10,2,Tumor region,0,3
+X8.V1.7,R7,X8,5,Eyes open,0,5
+X14.V1.351,R351,X14,4,Eyes closed,0,4
+X9.V1.56,R56,X9,5,Eyes open,0,5
+X8.V1.56,R56,X8,5,Eyes open,0,5
+X12.V1.643,R643,X12,2,Tumor region,0,2
+X9.V1.104,R104,X9,1,Seizure,1,1
+X13.V1.351,R351,X13,4,Eyes closed,0,2
+X11.V1.22,R22,X11,5,Eyes open,0,5
+X4.V1.734,R734,X4,1,Seizure,1,2
+X10.V1.13,R13,X10,5,Eyes open,0,2
+X2.V1.422,R422,X2,3,Healthy area,0,3
+X23.V1.910,R910,X23,4,Eyes closed,0,4
+X8.V1.924,R924,X8,1,Seizure,1,1
+X4.V1.582,R582,X4,3,Healthy area,0,3
+X6.V1.44,R44,X6,5,Eyes open,0,5
+X7.V1.910,R910,X7,4,Eyes closed,0,4
+X13.V1.710,R710,X13,4,Eyes closed,0,5
+X11.V1.571,R571,X11,4,Eyes closed,0,4
+X4.V1.217,R217,X4,1,Seizure,1,1
+X11.V1.582,R582,X11,3,Healthy area,0,2
+X9.V1.910,R910,X9,4,Eyes closed,0,4
+X14.V1.973,R973,X14,2,Tumor region,0,2
+X6.V1.111,R111,X6,4,Eyes closed,0,4
+X1.V1.331,R331,X1,4,Eyes closed,0,4
+X2.V1.65,R65,X2,5,Eyes open,0,5
+X13.V1.12,R12,X13,5,Eyes open,0,5
+X1.V1.111,R111,X1,4,Eyes closed,0,4
+X18.V1.7,R7,X18,5,Eyes open,0,4
+X22.V1.571,R571,X22,4,Eyes closed,0,4
+X19.V1.7,R7,X19,5,Eyes open,0,5
+X6.V1.372,R372,X6,3,Healthy area,0,3
+X16.V1.910,R910,X16,4,Eyes closed,0,4
+X17.V1.217,R217,X17,1,Seizure,1,1
+X18.V1.834,R834,X18,1,Seizure,1,1
+X7.V1.733,R733,X7,2,Tumor region,0,5
+X9.V1.23,R23,X9,5,Eyes open,0,5
+X8.V1.415,R415,X8,2,Tumor region,0,3
+X16.V1.951,R951,X16,4,Eyes closed,0,4
+X12.V1.151,R151,X12,4,Eyes closed,0,4
+X23.V1.643,R643,X23,2,Tumor region,0,2
+X6.V1.56,R56,X6,5,Eyes open,0,4
+X14.V1.284,R284,X14,1,Seizure,1,1
+X18.V1.910,R910,X18,4,Eyes closed,0,4
+X10.V1.564,R564,X10,1,Seizure,1,1
+X2.V1.483,R483,X2,2,Tumor region,0,3
+X13.V1.733,R733,X13,2,Tumor region,0,2
+X15.V1.902,R902,X15,3,Healthy area,0,3
+X8.V1.515,R515,X8,2,Tumor region,0,3
+X8.V1.50,R50,X8,5,Eyes open,0,5
+X20.V1.554,R554,X20,1,Seizure,1,1
+X12.V1.293,R293,X12,2,Tumor region,0,2
+X6.V1.611,R611,X6,4,Eyes closed,0,4
+X2.V1.232,R232,X2,3,Healthy area,0,2
+X1.V1.153,R153,X1,2,Tumor region,0,2
+X2.V1.874,R874,X2,1,Seizure,1,1
+X9.V1.592,R592,X9,3,Healthy area,0,3
+X12.V1.764,R764,X12,1,Seizure,1,1
+X12.V1.50,R50,X12,5,Eyes open,0,5
+X11.V1.143,R143,X11,2,Tumor region,0,3
+X5.V1.453,R453,X5,2,Tumor region,0,5
+X19.V1.293,R293,X19,2,Tumor region,0,2
+X1.V1.483,R483,X1,2,Tumor region,0,3
+X3.V1.403,R403,X3,2,Tumor region,0,2
+X4.V1.116,R116,X4,1,Seizure,1,1
+X4.V1.232,R232,X4,3,Healthy area,0,2
+X12.V1.421,R421,X12,4,Eyes closed,0,5
+X5.V1.511,R511,X5,4,Eyes closed,0,4
+X11.V1.953,R953,X11,2,Tumor region,0,5
+X20.V1.421,R421,X20,4,Eyes closed,0,4
+X20.V1.582,R582,X20,3,Healthy area,0,3
+X14.V1.902,R902,X14,3,Healthy area,0,3
+X2.V1.91,R91,X2,5,Eyes open,0,4
+X15.V1.102,R102,X15,3,Healthy area,0,3
+X5.V1.293,R293,X5,2,Tumor region,0,2
+X14.V1.331,R331,X14,4,Eyes closed,0,4
+X18.V1.924,R924,X18,1,Seizure,1,1
+X13.V1.712,R712,X13,3,Healthy area,0,2
+X4.V1.55,R55,X4,5,Eyes open,0,5
+X14.V1.962,R962,X14,3,Healthy area,0,3
+X16.V1.217,R217,X16,1,Seizure,1,1
+X4.V1.333,R333,X4,2,Tumor region,0,3
+X20.V1.902,R902,X20,3,Healthy area,0,3
+X19.V1.13,R13,X19,5,Eyes open,0,5
+X4.V1.86,R86,X4,5,Eyes open,0,5
+X17.V1.232,R232,X17,3,Healthy area,0,2
+X10.V1.421,R421,X10,4,Eyes closed,0,5
+X3.V1.554,R554,X3,1,Seizure,1,1
+X1.V1.902,R902,X1,3,Healthy area,0,3
+X17.V1.874,R874,X17,1,Seizure,1,1
+X21.V1.762,R762,X21,3,Healthy area,0,5
+X19.V1.354,R354,X19,1,Seizure,1,1

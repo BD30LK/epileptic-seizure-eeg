@@ -1,0 +1,5 @@
+task,split,model,test_accuracy,test_f1_macro,test_f1_positive,test_roc_auc,n_test_segments,n_test_recordings,overlap_of_test_recordings_with_train,fraction_test_segments_from_seen_recordings
+binary,recording_group,hist_gradient_boosting,0.9765217391304348,0.9619941271440269,0.9384965831435079,0.997835538752363,2300,100,0.0,0.0
+binary,random_segment,hist_gradient_boosting,0.9908695652173913,0.9857684632091201,0.9772481040086674,0.9989295841209831,2300,498,1.0,1.0
+multiclass,recording_group,hist_gradient_boosting,0.7156521739130435,0.7171546533381837,,,2300,100,0.0,0.0
+multiclass,random_segment,hist_gradient_boosting,0.8017391304347826,0.8009084108389388,,,2300,498,1.0,1.0

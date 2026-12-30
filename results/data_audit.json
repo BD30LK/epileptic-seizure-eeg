@@ -1,0 +1,106 @@
+{
+  "n_segments": 11500,
+  "n_samples_per_segment": 178,
+  "n_recordings": 500,
+  "n_subjects_available": 0,
+  "sampling_rate_hz": 173.61,
+  "segment_duration_s": 1.0252865618339957,
+  "n_classes": 5,
+  "class_counts": {
+    "1": 2300,
+    "2": 2300,
+    "3": 2300,
+    "4": 2300,
+    "5": 2300
+  },
+  "class_names": {
+    "1": "Seizure",
+    "2": "Tumor region",
+    "3": "Healthy area",
+    "4": "Eyes closed",
+    "5": "Eyes open"
+  },
+  "recordings_per_class": {
+    "1": 100,
+    "2": 100,
+    "3": 100,
+    "4": 100,
+    "5": 100
+  },
+  "segments_per_recording_min": 23,
+  "segments_per_recording_max": 23,
+  "missing_values": 0,
+  "nonfinite_signal_values": 0,
+  "duplicate_waveforms": 0,
+  "flatline_segments": 0,
+  "special_groups_without_final_token": [
+    "MISS_V1",
+    "MISS_V11",
+    "MISS_V12",
+    "MISS_V13",
+    "MISS_V14"
+  ],
+  "special_group_labels": {
+    "MISS_V1": 5,
+    "MISS_V11": 4,
+    "MISS_V12": 3,
+    "MISS_V13": 2,
+    "MISS_V14": 1
+  },
+  "bands_hz": {
+    "delta": [
+      0.5,
+      4.0
+    ],
+    "theta": [
+      4.0,
+      8.0
+    ],
+    "alpha": [
+      8.0,
+      13.0
+    ],
+    "beta": [
+      13.0,
+      30.0
+    ],
+    "gamma": [
+      30.0,
+      40.0
+    ]
+  },
+  "csv_sha256": "5ac55c71de5df20d2f47c39300c5b61df18ac5d1c40315e586310b794c32a98b",
+  "recording_group_definition": "Last dot-separated token (R<token>); five groups with no final token are recovered from the preceding token (MISS_<token>). Validation: every group has 23 segments, one label and 100 groups exist per class.",
+  "per_class": {
+    "1": {
+      "segments": 2300,
+      "recordings": 100,
+      "mean_amplitude_std": 302.6188325131382,
+      "mean_abs_amplitude": 244.46250122129948
+    },
+    "2": {
+      "segments": 2300,
+      "recordings": 100,
+      "mean_amplitude_std": 60.459174289914635,
+      "mean_abs_amplitude": 54.022171470444555
+    },
+    "3": {
+      "segments": 2300,
+      "recordings": 100,
+      "mean_amplitude_std": 47.65095815078002,
+      "mean_abs_amplitude": 45.03810942843185
+    },
+    "4": {
+      "segments": 2300,
+      "recordings": 100,
+      "mean_amplitude_std": 59.025601001255566,
+      "mean_abs_amplitude": 55.90608939912067
+    },
+    "5": {
+      "segments": 2300,
+      "recordings": 100,
+      "mean_amplitude_std": 38.423805066825366,
+      "mean_abs_amplitude": 38.389880312652664
+    }
+  }
+}

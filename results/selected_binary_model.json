@@ -1,0 +1,15 @@
+{
+  "task": "binary",
+  "model": "hist_gradient_boosting",
+  "model_display": "Hist. gradient boosting",
+  "best_params": {
+    "clf__learning_rate": 0.1,
+    "clf__max_leaf_nodes": 31
+  },
+  "cv_f1_positive_mean": 0.9432039657511618,
+  "cv_f1_positive_std": 0.008750574153265326,
+  "n_train_groups": 400,
+  "n_test_groups": 100,
+  "n_train_segments": 9200,
+  "n_test_segments": 2300
+}
